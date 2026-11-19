@@ -1420,6 +1420,16 @@
     "channel": "prerelease"
   },
   {
+    "id": "renderer-driver-droid-deck-dd-turnip-v0.8.0",
+    "name": "DD-Turnip v0.8.0 (Droid-Deck)",
+    "type": "RendererDriver",
+    "source": "Droid-Deck/Drivers",
+    "verName": "DD-Turnip-v0.8.0",
+    "verCode": 1,
+    "remoteUrl": "https://github.com/Droid-Deck/Drivers/releases/download/DD-Turnip-v0.8.0/DD-Turnip-v0.8.0.zip",
+    "channel": "prerelease"
+  },
+  {
     "id": "renderer-driver-droid-deck-dd-turnip-v0.5.0",
     "name": "DD-Turnip v0.5.0 (Droid-Deck)",
     "type": "RendererDriver",
