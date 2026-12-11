@@ -41,6 +41,16 @@
       "url": "https://github.com/skynetigor/winlator-skynet-components/releases/download/linux-fex-2610/fex-2610-linux-aarch64.tar.zst",
       "sha256": "a5633ead7d57f327176de618d3cdf622e9a68302bd934051760a4f61114c38c4",
       "size": 2144270
+    },
+    {
+      "id": "fex-2611",
+      "name": "FEX",
+      "emulator": "fex",
+      "version": "2611",
+      "channel": "prerelease",
+      "url": "https://github.com/skynetigor/winlator-skynet-components/releases/download/linux-fex-2611/fex-2611-bionic-aarch64.tar.zst",
+      "sha256": "0af39f9bffbb06570d9b5adcb10aafd03f4c904a883b8e151554fe15860003a7",
+      "size": 1785665
     }
   ],
   "drivers": [

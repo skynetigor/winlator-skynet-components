@@ -496,6 +496,15 @@
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/FEXCore/2610.wcp"
   },
   {
+    "id": "fexcore-2611",
+    "name": "FEXCore 2611",
+    "type": "FEXCore",
+    "verName": "2611",
+    "verCode": 1,
+    "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/FEXCore/2611.wcp",
+    "channel": "prerelease"
+  },
+  {
     "id": "vkd3d-2.7-proton",
     "name": "VKD3D 2.7-proton",
     "type": "VKD3D",
