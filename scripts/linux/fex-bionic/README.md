@@ -27,6 +27,23 @@ FEX-2610 built as an Android program (no glibc runtime, no PRoot) so a Linux x86
 | 0015 | The auxv entry FEX calls `AT_PLATFORM` used tag 24 (`AT_BASE_PLATFORM`); it is 15 |
 | 0016 | A file mapping (or `mprotect`) that the kernel refuses with PROT_EXEC (a file on a noexec mount such as Android's shared storage) is retried without PROT_EXEC; the host never executes guest memory. BeamNG then runs from shared storage with no staged copy |
 
+## Other FEX tags
+
+`FEX_TAG=FEX-2611 ./build.sh` builds another upstream tag with the same series. `patches/<tag>/` adjusts the series to that tag: a file
+there replaces the patch of the same name, and `<name>.skip` drops it. For FEX-2611, `0001` is rebased (its `PTHREAD_LIB` hunk is gone
+upstream and the `HAS_PROGRAM_INVOCATION_NAME` hunk differs by a space) and `0002` is skipped (already upstream). The build also passes
+`-DBUILD_TESTING=OFF`: FEX-2611's CMake runs `nproc` for the test targets, which macOS does not have.
+
+`package.sh <build output> <FEX source checkout> <tag> <FEX release package for the thunks>` makes the `linux.json` package
+(`fex-2611-bionic-aarch64.tar.zst`: `bin/FEX`, `bin/FEXServer`, the guest thunks, licences and `share/doc/BUILD.json`) and prints the
+catalog entry. The guest thunks come from the older release package; check that `ThunkLibs/` is unchanged between the two tags
+(FEX-2610 to FEX-2611: only the CMake files and two lines of the generator changed).
+
+Built and packaged this way: FEX-2611 (release `linux-fex-2611`), commit `8f92e80dccd043e5f9e2cec1be69f5168562eab9`, stripped `FEX`
+sha256 `01da542668a34eafcf1251fbcd39051a9b179d9dff1d30759b6c1393db24e670`, `FEXServer`
+`f9c0fd55f53fcf946addadaf243eca34d91d94b4e78ae2d5b84ca601748b5e95`. Patch 0012's `openat2` probe forks a child that dies with SIGSYS on
+Android 16 by design; the crash dumps of that child in the log are expected.
+
 ## Code cache status (`FEX_ENABLECODECACHINGWIP=1`, experimental)
 
 FEX's persistent code cache is marked work-in-progress upstream. Findings on Android (FEX-2610, SM-F976B):
