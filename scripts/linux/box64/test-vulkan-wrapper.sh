@@ -35,7 +35,8 @@ int main(void) {
     for (int i = 0; i < 2; ++i) {
         get_proc get = (get_proc)dlsym(library, names[i]);
         if (!get || !get(0, names[i])) return 2;
-        if (get(0, "vkCmdDispatchTileQCOM")) return 3;
+        /* Box64 0.4.5 wraps vkCmdDispatchTileQCOM itself, 0.4.4 did not: either answer is fine, a crash is not. */
+        (void)get(0, "vkCmdDispatchTileQCOM");
         if (get(0, "vkSkyNetUnwrappedProbe")) return 4;
         if (get(0, "vkCreateInstance")) return 5;
         printf("PASS %s: known function resolves; unsupported and absent functions return NULL\n", names[i]);

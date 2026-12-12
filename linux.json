@@ -33,6 +33,16 @@
       "size": 16243258
     },
     {
+      "id": "box64-0.4.5-r1",
+      "name": "Box64",
+      "emulator": "box64",
+      "version": "0.4.5-r1",
+      "channel": "prerelease",
+      "url": "https://github.com/skynetigor/winlator-skynet-components/releases/download/linux-box64-0.4.5-r1/box64-0.4.5-r1-linux-aarch64.tar.zst",
+      "sha256": "41af1bfa607c1b1122c38327e933ab5f7789354e47b0881c15ea9103710e1a47",
+      "size": 19072365
+    },
+    {
       "id": "fex-2610",
       "name": "FEX",
       "emulator": "fex",

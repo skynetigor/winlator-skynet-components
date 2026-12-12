@@ -2,9 +2,9 @@
 # Builds Box64 for the Winlator skyNET Linux runtime: a glibc aarch64 build (NOT the Android/bionic one that Wine
 # containers use), packaged as a tar.zst the app installs under files/linux-emulators/<id>/.
 #
-#   build.sh <box64 tag> <output dir> [package revision, e.g. r2]
+#   [PACKAGE_VERSION=0.4.5] build.sh <box64 tag> <output dir> [package revision, e.g. r2]
 #
-# Needs an aarch64 Linux machine (GitHub runner ubuntu-24.04-arm) with: git cmake make gcc python3 zstd binutils
+# Needs an aarch64 Linux machine (GitHub runner ubuntu-24.04-arm) with: git curl cmake make gcc python3 zstd binutils
 # and, for the smoke test, gcc-x86-64-linux-gnu.
 set -euo pipefail
 
@@ -18,7 +18,8 @@ WORK=$(mktemp -d)
 mkdir -p "$OUT"
 OUT=$(cd "$OUT" && pwd)
 
-VERSION=${TAG#v}
+# A tag such as v0.4.5-2 is an upstream snapshot of 0.4.5: PACKAGE_VERSION names the package after the release it leads to.
+VERSION=${PACKAGE_VERSION:-${TAG#v}}
 VERSION=${VERSION}${REVISION:+-$REVISION}
 NAME=box64-${VERSION}-linux-aarch64
 
@@ -27,21 +28,29 @@ git clone https://github.com/ptitSeb/box64.git "$WORK/src"
 git -C "$WORK/src" checkout "$TAG"
 COMMIT=$(git -C "$WORK/src" rev-parse HEAD)
 
-# Our patches (scripts/linux/box64/patches/*.patch), applied in name order.
+# Our patches (scripts/linux/box64/patches/*.patch), applied in name order. For one upstream tag, patches/<tag>/<name>
+# replaces the patch of that name (rebased onto the tag) and patches/<tag>/<name>.skip drops it (upstream has the change).
+HERE=$(cd "$(dirname "$0")" && pwd)
 PATCHES=()
-for patch in "$(cd "$(dirname "$0")" && pwd)"/patches/*.patch; do
+for patch in "$HERE"/patches/*.patch; do
   [ -e "$patch" ] || continue
+  n=$(basename "$patch")
+  [ -e "$HERE/patches/$TAG/$n.skip" ] && continue
+  if [ -e "$HERE/patches/$TAG/$n" ]; then patch="$HERE/patches/$TAG/$n"; n="$TAG/$n"; fi
   git -C "$WORK/src" apply "$patch"
-  PATCHES+=("$(basename "$patch")")
+  PATCHES+=("$n")
 done
 PATCH_JSON=$(printf '"%s",' "${PATCHES[@]}" | sed 's/,$//')
 
-# Generic arm64 (no -march tuning for one CPU), dynarec on, the x86_64 libs Box64 does not wrap bundled in.
+# Generic arm64 (no -march tuning for one CPU), dynarec on, the x86_64 libs Box64 does not wrap (its x64lib folder) installed.
 # ANDROID / TERMUX / WINLATOR_GLIBC stay off: this is a plain glibc build.
+# BUNDLE_X86_LIBS: up to v0.4.4 the option changed nothing (x64lib is installed anyway); since v0.4.5 it also downloads a bundle of
+# ~230 Ubuntu x86 and x86_64 libraries (libc6, SDL3, ...) that would shadow the root filesystem's own, so v0.4.5 builds pass OFF.
+BUNDLE_X86_LIBS=${BUNDLE_X86_LIBS:-ON}
 cmake -S "$WORK/src" -B "$WORK/build" \
   -DARM_DYNAREC=ON \
   -DCMAKE_BUILD_TYPE=RelWithDebInfo \
-  -DBUNDLE_X86_LIBS=ON \
+  -DBUNDLE_X86_LIBS="$BUNDLE_X86_LIBS" \
   -DNO_CONF_INSTALL=ON
 cmake --build "$WORK/build" -j"$(nproc)"
 make -C "$WORK/build" install DESTDIR="$WORK/stage"
@@ -69,7 +78,7 @@ cat > "$PKG/meta.json" <<JSON
   "upstream": {"repo": "https://github.com/ptitSeb/box64", "tag": "$TAG", "commit": "$COMMIT"},
   "patches": [${PATCH_JSON}],
   "build": {
-    "cmake": "-DARM_DYNAREC=ON -DCMAKE_BUILD_TYPE=RelWithDebInfo -DBUNDLE_X86_LIBS=ON -DNO_CONF_INSTALL=ON",
+    "cmake": "-DARM_DYNAREC=ON -DCMAKE_BUILD_TYPE=RelWithDebInfo -DBUNDLE_X86_LIBS=$BUNDLE_X86_LIBS -DNO_CONF_INSTALL=ON",
     "gcc": "$(gcc -dumpfullversion)",
     "cmakeVersion": "$(cmake --version | head -1 | awk '{print $3}')",
     "host": "$(. /etc/os-release && echo "$PRETTY_NAME")"
