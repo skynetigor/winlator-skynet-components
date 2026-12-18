@@ -1,0 +1,23 @@
+diff --git a/Source/Tools/FEXInterpreter/FEXInterpreter.cpp b/Source/Tools/FEXInterpreter/FEXInterpreter.cpp
+index 52bdba1..dd84cf8 100644
+--- a/Source/Tools/FEXInterpreter/FEXInterpreter.cpp
++++ b/Source/Tools/FEXInterpreter/FEXInterpreter.cpp
+@@ -177,12 +177,18 @@ fextl::unique_ptr<FEX::HLE::MemAllocator> InitAllocator(bool Is64Bit) {
+   // TODO: It's unclear how reliably this exhausts those reserves
+   // TODO: This will likely consume one arena inside the 32-bit VA space.
+   //   - (HdkR): I've noticed jemalloc consuming an 8MB arena commonly.
++#ifndef __ANDROID__
+   FEXCore::Allocator::YesIKnowImNotSupposedToUseTheGlibcAllocator glibc;
+   void* data;
+   do {
+     data = malloc(0x1);
+   } while (reinterpret_cast<uintptr_t>(data) >> 32 != 0);
+   free(data);
++#else
++  // Bionic's allocator (Scudo) never hands out an address below 4 GiB, so this loop would not end: every malloc(1) is another high
++  // pointer, about 1 GB of heap a second until Scudo runs out of address space and aborts. Its regions are mapped at high addresses,
++  // far from the guest's 32-bit space, so there is no reserve to exhaust.
++#endif
+ 
+   return Allocator;
+ }
