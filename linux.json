@@ -61,6 +61,16 @@
       "url": "https://github.com/skynetigor/winlator-skynet-components/releases/download/linux-fex-2611/fex-2611-bionic-aarch64.tar.zst",
       "sha256": "0af39f9bffbb06570d9b5adcb10aafd03f4c904a883b8e151554fe15860003a7",
       "size": 1785665
+    },
+    {
+      "id": "cross86-c250de8-r1",
+      "name": "Cross86",
+      "emulator": "cross86",
+      "version": "c250de8-r1",
+      "channel": "prerelease",
+      "url": "https://github.com/skynetigor/winlator-skynet-components/releases/download/linux-cross86-c250de8-r1/cross86-c250de8-r1-linux-aarch64.tar.zst",
+      "sha256": "1a33c740d4d5f399da7cc95a46fe7c79b0e90958fa5616fafb5bd0dd4808a7d8",
+      "size": 1722874
     }
   ],
   "drivers": [
