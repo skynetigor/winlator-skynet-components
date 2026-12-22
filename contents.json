@@ -1,5 +1,14 @@
 [
   {
+    "id": "dxvk-3.1.1-cbd2206-arm64-sm8850",
+    "name": "DXVK 3.1.1 snapshot cbd2206 (Windows ARM64 native, Snapdragon 8 Elite Gen 5)",
+    "type": "DXVK",
+    "verName": "3.1.1-cbd2206-arm64-sm8850",
+    "verCode": 1,
+    "remoteUrl": "https://github.com/skynetigor/winlator-skynet-components/releases/download/dxvk-3.1.1-cbd2206-arm64-sm8850/dxvk-3.1.1-cbd2206-arm64-sm8850.wcp",
+    "channel": "prerelease"
+  },
+  {
     "id": "dxvk-sarek-1.14.1-arm64",
     "name": "DXVK 1.14.1 Sarek (Windows ARM64 native)",
     "type": "DXVK",

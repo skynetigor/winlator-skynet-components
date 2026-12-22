@@ -35,11 +35,12 @@ Official [DXVK](https://github.com/doitsujin/dxvk) 3.x releases. Every release h
 | 3.0.1 | [dxvk-3.0.1](https://github.com/skynetigor/winlator-skynet-components/releases/tag/dxvk-3.0.1) |
 | 3.0 | [dxvk-3.0](https://github.com/skynetigor/winlator-skynet-components/releases/tag/dxvk-3.0) |
 
-### DXVK-Sarek 1.14.1 (Windows ARM64 native)
+### DXVK for Windows ARM64 (native)
 
 | Version | Release |
 | --- | --- |
 | 1.14.1-sarek-arm64 | [dxvk-sarek-1.14.1-arm64](https://github.com/skynetigor/winlator-skynet-components/releases/tag/dxvk-sarek-1.14.1-arm64) |
+| 3.1.1-cbd2206-arm64-sm8850 (DXVK master snapshot, built for the Snapdragon 8 Elite Gen 5) | [dxvk-3.1.1-cbd2206-arm64-sm8850](https://github.com/skynetigor/winlator-skynet-components/releases/tag/dxvk-3.1.1-cbd2206-arm64-sm8850) |
 
 Pure ARM64 DLLs in `system32`, for Windows ARM64 containers and shortcuts. Other containers do not list it.
 
