@@ -15,7 +15,7 @@ The binaries are **not** stored in git. Each one is a GitHub Release asset, with
 | `id` | Stable identifier. Never changes once published, even if the name, version or URL do. |
 | `name` | Display name. Free text, can be changed at any time. |
 | `type` | Component type (`DXVK`, `Box64`, `FEXCore`, `RendererDriver` for Adrenotools Turnip zips, `Container` for game configs, ...). |
-| `verName` | Version string the app uses internally. For ARM64EC builds it must contain `arm64ec`, the app filters on that. |
+| `verName` | Version string the app uses internally, shown in the version dropdowns. For ARM64EC builds it must contain `arm64ec`, the app filters on that. A native ARM64 DXVK/VKD3D build (pure ARM64 DLLs, for Windows ARM64 containers only) must contain `arm64` and not `arm64ec`: the app lists it only for native ARM64 containers. |
 | `verCode` | Integer version, bump it when you republish the same `id`. |
 | `remoteUrl` | Direct download URL of the `.wcp`. |
 | `channel` | Optional: `stable` or `prerelease`; the app shows it as a badge. No badge when absent. |
@@ -34,6 +34,14 @@ Official [DXVK](https://github.com/doitsujin/dxvk) 3.x releases. Every release h
 | 3.0.2 | [dxvk-3.0.2](https://github.com/skynetigor/winlator-skynet-components/releases/tag/dxvk-3.0.2) |
 | 3.0.1 | [dxvk-3.0.1](https://github.com/skynetigor/winlator-skynet-components/releases/tag/dxvk-3.0.1) |
 | 3.0 | [dxvk-3.0](https://github.com/skynetigor/winlator-skynet-components/releases/tag/dxvk-3.0) |
+
+### DXVK-Sarek 1.14.1 (Windows ARM64 native)
+
+| Version | Release |
+| --- | --- |
+| 1.14.1-sarek-arm64 | [dxvk-sarek-1.14.1-arm64](https://github.com/skynetigor/winlator-skynet-components/releases/tag/dxvk-sarek-1.14.1-arm64) |
+
+Pure ARM64 DLLs in `system32`, for Windows ARM64 containers and shortcuts. Other containers do not list it.
 
 ### Rebuilding
 
