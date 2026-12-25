@@ -19,6 +19,8 @@ The binaries are **not** stored in git. Each one is a GitHub Release asset, with
 | `verCode` | Integer version, bump it when you republish the same `id`. |
 | `remoteUrl` | Direct download URL of the `.wcp`. |
 | `channel` | Optional: `stable` or `prerelease`; the app shows it as a badge. No badge when absent. |
+| `gpus` | Optional, on `RendererDriver` entries: which GPUs the build is for, as Adreno models (`"840"`) or generations (`"8xx"`, `"6xx"`, `"7xx"`). The app lists a tagged driver only on a matching GPU (the user can still pick "Show all drivers"); an entry without it is shown on every Adreno as "not tested on your GPU". Tag only from what the build's own notes or a test say. |
+| `family` | Optional: the GPU family the entry is for (`adreno` when absent; reserved for `mali` and others). |
 
 ## DXVK 3
 

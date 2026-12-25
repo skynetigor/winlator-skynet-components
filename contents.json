@@ -592,7 +592,11 @@
     "type": "RendererDriver",
     "verName": "v891.7",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v891.7/v891.7.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v891.7/v891.7.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v863.1-a7xx-v863.1",
@@ -600,7 +604,11 @@
     "type": "RendererDriver",
     "verName": "v863.1",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v863.1_a7xx/v863.1.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v863.1_a7xx/v863.1.zip",
+    "gpus": [
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v37-turnip-gen8-v37",
@@ -616,7 +624,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V37_patch",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v37/Turnip_Gen8_V37_patch.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v37/Turnip_Gen8_V37_patch.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v37-turnip-v26.3.0-r6-oneui",
@@ -624,7 +636,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.3.0-R6-Oneui",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v37/Turnip_v26.3.0-R6-Oneui.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v37/Turnip_v26.3.0-R6-Oneui.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v37-turnip-v26.3.0-r6",
@@ -640,7 +657,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V36",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v36/Turnip_Gen8_V36.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v36/Turnip_Gen8_V36.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v35-turnip-gen8-v35",
@@ -648,7 +669,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V35",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v35/Turnip_Gen8_V35.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v35/Turnip_Gen8_V35.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v34-turnip-gen8-v34",
@@ -656,7 +681,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V34",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v34/Turnip_Gen8_V34.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v34/Turnip_Gen8_V34.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v33-turnip-gen8-v33",
@@ -664,7 +693,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V33",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v33/Turnip_Gen8_V33.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v33/Turnip_Gen8_V33.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v32-turnip-gen8-v32",
@@ -672,7 +705,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V32",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v32/Turnip_Gen8_V32.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v32/Turnip_Gen8_V32.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.3.0-r5-turnip-v26.3.0-r5-oneui",
@@ -680,7 +717,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.3.0-R5-Oneui",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R5/Turnip_v26.3.0-R5-Oneui.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R5/Turnip_v26.3.0-R5-Oneui.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.3.0-r5-turnip-v26.3.0-r5",
@@ -688,7 +730,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.3.0-R5",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R5/Turnip_v26.3.0-R5.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R5/Turnip_v26.3.0-R5.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.3.0-r4-turnip-v26.3.0-r4-oneui",
@@ -696,7 +743,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.3.0-R4-Oneui",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R4/Turnip_v26.3.0-R4-Oneui.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R4/Turnip_v26.3.0-R4-Oneui.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.3.0-r4-turnip-v26.3.0-r4",
@@ -704,7 +756,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.3.0-R4",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R4/Turnip_v26.3.0-R4.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R4/Turnip_v26.3.0-R4.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.3.0-r3-turnip-v26.3.0-r3-oneui",
@@ -712,7 +769,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.3.0-R3-Oneui",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R3/Turnip_v26.3.0-R3-Oneui.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R3/Turnip_v26.3.0-R3-Oneui.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.3.0-r3-turnip-v26.3.0-r3",
@@ -720,7 +782,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.3.0-R3",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R3/Turnip_v26.3.0-R3.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R3/Turnip_v26.3.0-R3.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.3.0-r2-turnip-v26.3.0-r2-oneui",
@@ -728,7 +795,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.3.0-R2-Oneui",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R2/Turnip_v26.3.0-R2-Oneui.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R2/Turnip_v26.3.0-R2-Oneui.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.3.0-r2-turnip-v26.3.0-r2",
@@ -736,7 +808,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.3.0-R2",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R2/Turnip_v26.3.0-R2.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R2/Turnip_v26.3.0-R2.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.3.0-r1-turnip-v26.3.0-r1-oneui",
@@ -744,7 +821,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.3.0-R1-Oneui",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R1/Turnip_v26.3.0-R1-Oneui.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R1/Turnip_v26.3.0-R1-Oneui.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.3.0-r1-turnip-v26.3.0-r1",
@@ -752,7 +834,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.3.0-R1",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R1/Turnip_v26.3.0-R1.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.3.0-R1/Turnip_v26.3.0-R1.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.2.0-r8-turnip-v26.2.0-r8",
@@ -768,7 +855,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.2.0-R8_OneUI",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R8/Turnip_v26.2.0-R8_OneUI.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R8/Turnip_v26.2.0-R8_OneUI.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.2.0-r7-turnip-v26.2.0-r7-oneui",
@@ -776,7 +868,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.2.0-R7-Oneui",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R7/Turnip_v26.2.0-R7-Oneui.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R7/Turnip_v26.2.0-R7-Oneui.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.2.0-r7-turnip-v26.2.0-r7",
@@ -784,7 +881,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.2.0-R7",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R7/Turnip_v26.2.0-R7.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R7/Turnip_v26.2.0-R7.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.2.0-r6-turnip-v26.2.0-r6",
@@ -792,7 +894,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.2.0-R6",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R6/Turnip_v26.2.0-R6.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R6/Turnip_v26.2.0-R6.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.2.0-r6-turnip-v26.2.0-r6-oneui",
@@ -800,7 +907,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.2.0-R6_Oneui",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R6/Turnip_v26.2.0-R6_Oneui.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R6/Turnip_v26.2.0-R6_Oneui.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.2.0-r5-turnip-v26.2.0-r5-oneui",
@@ -808,7 +920,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.2.0-R5_OneUI",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R5/Turnip_v26.2.0-R5_OneUI.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R5/Turnip_v26.2.0-R5_OneUI.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.2.0-r5-turnip-v26.2.0-r5",
@@ -816,7 +933,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.2.0_R5",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R5/Turnip_v26.2.0_R5.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R5/Turnip_v26.2.0_R5.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.2.0-r5-turnip-v26.2.0-r5-patched",
@@ -824,7 +946,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.2.0_R5_patched",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R5/Turnip_v26.2.0_R5_patched.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R5/Turnip_v26.2.0_R5_patched.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.2.0-r4-turnio-v26.2.0-r4",
@@ -832,7 +959,12 @@
     "type": "RendererDriver",
     "verName": "Turnio_v26.2.0_R4",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R4/Turnio_v26.2.0_R4.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R4/Turnio_v26.2.0_R4.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.2.0-r4-turnip-v26.2.0-r4-oneui",
@@ -840,7 +972,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.2.0_R4_OneUI",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R4/Turnip_v26.2.0_R4_OneUI.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R4/Turnip_v26.2.0_R4_OneUI.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-turnip-v26.3.0-r3-turnip-26.2.0-r3-oneui",
@@ -848,7 +985,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_26.2.0_R3_OneUI",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/turnip_v26.3.0_r3/Turnip_26.2.0_R3_OneUI.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/turnip_v26.3.0_r3/Turnip_26.2.0_R3_OneUI.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-turnip-v26.3.0-r3-turnip-v26.2.0-r3",
@@ -856,7 +998,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.2.0_R3",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/turnip_v26.3.0_r3/Turnip_v26.2.0_R3.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/turnip_v26.3.0_r3/Turnip_v26.2.0_R3.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-gen-8-v31-turnip-gen8-v31",
@@ -864,7 +1011,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V31",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/gen_8_v31/Turnip_Gen8_V31.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/gen_8_v31/Turnip_Gen8_V31.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-gen-8-v30-turnip-gen8-v30",
@@ -880,7 +1031,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V29",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v29/Turnip_Gen8_V29.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v29/Turnip_Gen8_V29.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.2.0-r2-turnip-v26.2.0-r2",
@@ -888,7 +1043,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.2.0_R2",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R2/Turnip_v26.2.0_R2.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R2/Turnip_v26.2.0_R2.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v28-turnip-gen8-v28",
@@ -896,7 +1056,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V28",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v28/Turnip_Gen8_V28.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v28/Turnip_Gen8_V28.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.2.0-r1-turnip-v26.2.0-r1",
@@ -904,7 +1068,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.2.0_R1",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R1/Turnip_v26.2.0_R1.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.2.0-R1/Turnip_v26.2.0_R1.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.1.0-auto-turnip-new-autotuner-v26.1.0",
@@ -912,7 +1081,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_New_Autotuner_v26.1.0",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1.0_auto/Turnip_New_Autotuner_v26.1.0.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1.0_auto/Turnip_New_Autotuner_v26.1.0.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v27.1-turnip-gen8-v27",
@@ -920,7 +1094,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V27",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27.1/Turnip_Gen8_V27.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27.1/Turnip_Gen8_V27.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-26.1.0-r6-turnip-v26.1.0-r6",
@@ -928,7 +1106,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.1.0_R6",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/26.1.0_r6/Turnip_v26.1.0_R6.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/26.1.0_r6/Turnip_v26.1.0_R6.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.1.0-r5-turnip-v26.1.0-r5",
@@ -936,7 +1119,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.1.0_R5",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1.0-R5/Turnip_v26.1.0_R5.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1.0-R5/Turnip_v26.1.0_R5.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v863.1-v863.1",
@@ -944,7 +1132,11 @@
     "type": "RendererDriver",
     "verName": "v863.1",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v863.1/v863.1.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v863.1/v863.1.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v849-v849",
@@ -952,7 +1144,12 @@
     "type": "RendererDriver",
     "verName": "v849",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v849/v849.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v849/v849.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v849-v849-a6xx",
@@ -960,7 +1157,11 @@
     "type": "RendererDriver",
     "verName": "v849_a6xx",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v849/v849_a6xx.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v849/v849_a6xx.zip",
+    "gpus": [
+      "6xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.1.2-turnip-gen8-v26",
@@ -968,7 +1169,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V26",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1.2/Turnip_Gen8_V26.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1.2/Turnip_Gen8_V26.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.1.0-r4-turnip-v26.1.0-r4",
@@ -976,7 +1181,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.1.0_R4",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1.0-R4/Turnip_v26.1.0_R4.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1.0-R4/Turnip_v26.1.0_R4.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-26.1.0v3-turnip-v26.1.0-r3",
@@ -984,7 +1194,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.1.0_R3",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/26.1.0v3/Turnip_v26.1.0_R3.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/26.1.0v3/Turnip_v26.1.0_R3.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v27-turnip-gen8-v25",
@@ -992,7 +1207,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V25",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27/Turnip_Gen8_V25.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v27/Turnip_Gen8_V25.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.1.0-turnip-gen8-v24",
@@ -1000,7 +1219,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V24",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1.0/Turnip_Gen8_V24.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1.0/Turnip_Gen8_V24.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.1.0-turnip-v26.0.0-autotuner",
@@ -1008,7 +1231,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.0.0_Autotuner",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1.0/Turnip_v26.0.0_Autotuner.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1.0/Turnip_v26.0.0_Autotuner.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.1.0-turnip-v26.1.0-r2",
@@ -1016,7 +1244,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.1.0_R2",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1.0/Turnip_v26.1.0_R2.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1.0/Turnip_v26.1.0_R2.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.1-turnip-v26.0.0-autotuner",
@@ -1024,7 +1257,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.0.0_Autotuner",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1/Turnip_v26.0.0_Autotuner.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1/Turnip_v26.0.0_Autotuner.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.1-turnip-v26.1.0",
@@ -1032,7 +1270,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.1.0",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1/Turnip_v26.1.0.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1/Turnip_v26.1.0.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v26.1-turnip-v26.1.0-a6xx-fix",
@@ -1040,7 +1283,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.1.0_a6xx_fix",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1/Turnip_v26.1.0_a6xx_fix.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v26.1/Turnip_v26.1.0_a6xx_fix.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v23-turnip-gen8-v23",
@@ -1048,7 +1296,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V23",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v23/Turnip_Gen8_V23.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v23/Turnip_Gen8_V23.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-m1-turnip-v26.0.0-m1",
@@ -1056,7 +1308,12 @@
     "type": "RendererDriver",
     "verName": "Turnip_v26.0.0_M1",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/m1/Turnip_v26.0.0_M1.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/m1/Turnip_v26.0.0_M1.zip",
+    "gpus": [
+      "6xx",
+      "7xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v22-turnip-gen8-v22",
@@ -1064,7 +1321,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V22",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v22/Turnip_Gen8_V22.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v22/Turnip_Gen8_V22.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v21-turnip-gen8-v21",
@@ -1072,7 +1333,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V21",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v21/Turnip_Gen8_V21.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v21/Turnip_Gen8_V21.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v20-turnip-gen8-v20",
@@ -1080,7 +1345,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V20",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v20/Turnip_Gen8_V20.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v20/Turnip_Gen8_V20.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v19-turnip-gen8-v19",
@@ -1088,7 +1357,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V19",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v19/Turnip_Gen8_V19.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v19/Turnip_Gen8_V19.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v18-turnip-gen8-v18",
@@ -1096,7 +1369,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V18",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v18/Turnip_Gen8_V18.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v18/Turnip_Gen8_V18.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v17-turnip-gen8-v17",
@@ -1104,7 +1381,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V17",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v17/Turnip_Gen8_V17.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v17/Turnip_Gen8_V17.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v16-turnip-gen8-v16",
@@ -1112,7 +1393,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V16",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v16/Turnip_Gen8_V16.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v16/Turnip_Gen8_V16.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v15-turnip-gen8-v15",
@@ -1120,7 +1405,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V15",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v15/Turnip_Gen8_V15.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v15/Turnip_Gen8_V15.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v14-turnip-gen8-v14",
@@ -1128,7 +1417,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V14",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v14/Turnip_Gen8_V14.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v14/Turnip_Gen8_V14.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v13-turnip-gen8-v13",
@@ -1136,7 +1429,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V13",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v13/Turnip_Gen8_V13.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v13/Turnip_Gen8_V13.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v12-turnip-gen8-v12",
@@ -1144,7 +1441,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V12",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v12/Turnip_Gen8_V12.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v12/Turnip_Gen8_V12.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v11-turnip-gen8-v11",
@@ -1152,7 +1453,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V11",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v11/Turnip_Gen8_V11.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v11/Turnip_Gen8_V11.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v10-turnip-gen8-v10-mr",
@@ -1160,7 +1465,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V10+MR",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v10/Turnip_Gen8_V10%2BMR.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v10/Turnip_Gen8_V10%2BMR.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v10-turnip-gen8-v10",
@@ -1168,7 +1477,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V10",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v10/Turnip_Gen8_V10.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v10/Turnip_Gen8_V10.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-v9-turnip-gen8-v9",
@@ -1176,7 +1489,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V9",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v9/Turnip_Gen8_V9.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v9/Turnip_Gen8_V9.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-turnip-gen8-20260110-81f4eb0-turnip-gen8-hacks-81f4eb0",
@@ -1184,7 +1501,11 @@
     "type": "RendererDriver",
     "verName": "Turnip-Gen8-Hacks-81f4eb0",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Turnip-Gen8-20260110-81f4eb0/Turnip-Gen8-Hacks-81f4eb0.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Turnip-Gen8-20260110-81f4eb0/Turnip-Gen8-Hacks-81f4eb0.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-turnip-dxvk-20260111-c15bde8-turnip-gen8-v6",
@@ -1192,7 +1513,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V6",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Turnip-DXVK-20260111-c15bde8/Turnip_Gen8_V6.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Turnip-DXVK-20260111-c15bde8/Turnip_Gen8_V6.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-turnip-a830-v7-20260111-d858792-turnip-gen8-v7",
@@ -1200,7 +1525,11 @@
     "type": "RendererDriver",
     "verName": "Turnip_Gen8_V7",
     "verCode": 1,
-    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Turnip-A830-v7-20260111-d858792/Turnip_Gen8_V7.zip"
+    "remoteUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/Turnip-A830-v7-20260111-d858792/Turnip_Gen8_V7.zip",
+    "gpus": [
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-stevenmxz-mesa-main-20260108-5ac41be-turnip-main-5ac41be",
@@ -1434,7 +1763,12 @@
     "verName": "mainline-turnip-V32",
     "verCode": 1,
     "remoteUrl": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/download/tu_v32/mainline-turnip-V32.zip",
-    "channel": "prerelease"
+    "channel": "prerelease",
+    "gpus": [
+      "7xx",
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-whitebelyash-tu-v32-mainline-turnip-sync-v32",
@@ -1444,7 +1778,12 @@
     "verName": "mainline-turnip-sync-V32",
     "verCode": 1,
     "remoteUrl": "https://github.com/whitebelyash/AdrenoToolsDrivers/releases/download/tu_v32/mainline-turnip-sync-V32.zip",
-    "channel": "prerelease"
+    "channel": "prerelease",
+    "gpus": [
+      "7xx",
+      "8xx"
+    ],
+    "family": "adreno"
   },
   {
     "id": "renderer-driver-droid-deck-dd-turnip-v0.8.0",
