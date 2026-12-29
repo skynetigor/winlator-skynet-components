@@ -63,6 +63,12 @@ Automatic renderer selection uses exact Adreno model mappings and Android API ra
 
 Adreno 810 (including Android API 36) maps to **Turnip Gen8 V30**, alongside Adreno 830. [Upstream](https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/gen_8_v30) lists experimental support for both models. The package checksum, Android driver layout, and binary support markers were checked; Steam rendering and DMA-BUF import on an Adreno 810 device remain untested. `testedGpus` stays empty until device validation.
 
+Samsung Xclipse (Exynos) GPUs are named with their family, `xclipse-940`: Adreno 530, 540 and 550 exist too, and an app older than these entries skips an entry it cannot read. They map to **RADV Xclipse** ([JimVulkan/radv-xclipse](https://github.com/JimVulkan/radv-xclipse), MIT, Android 14 or newer). An Exynos with a Mali GPU has no entry and uses the phone's driver. Three optional fields describe a driver:
+
+- `rendererAuto: false`: Auto uses it for games only; the app's screen renderer keeps the phone's driver. Remove it once the renderer is known to work with the driver.
+- `nativeBcn: true`: the driver decodes BCn textures itself, so the wrapper's automatic BCn emulation stays off.
+- `disabledExtensions`: Vulkan extensions hidden from games on these GPUs (ray tracing on the Xclipse 950 and 960 hangs the GPU).
+
 This is a remote catalog update, not an APK update. Refresh the app's registry while online and retry with the shortcut's Renderer driver set to Auto.
 
 ## The Linux desktop (`../linux.json`, `desktops`)

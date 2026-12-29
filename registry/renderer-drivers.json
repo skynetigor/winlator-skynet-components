@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 12,
+  "revision": 14,
   "drivers": [
     {
       "id": "Turnip Gen8 V30",
@@ -105,6 +105,23 @@
       "notes": "Experimental A8xx Turnip (Mesa 27.0.0-devel, Vulkan 1.4.367, whitebelyash turnip/gen8 stack, KGSL) by The412Banner, release v27.0.0-20261104-r3; the zip and its library are byte-identical to the build measured here. Lower priority than DD-Turnip v0.1.1 so automatic selection on Adreno 840 is unchanged; selected explicitly by the BeamNG FEX + bionic presets. BeamNG 0.39.4 West Coast, Normal graphics, 1280x720 in-game, parked scene, Redmagic Astra 2 (Adreno 840): 41.4 fps against 40.3 for DD-Turnip (three alternating launch pairs, ahead in each; a 2-3% edge, not a large one). The builder's own release notes say its CI builds are not tested on a device."
     },
     {
+      "id": "Mesa Turnip v27.0.0-20261112-r4-A8xx",
+      "platform": "android",
+      "gpus": [
+        "840"
+      ],
+      "minApi": 29,
+      "maxApi": 37,
+      "priority": 88,
+      "dmaBufImport": true,
+      "url": "https://github.com/The412Banner/Banners-Turnip/releases/download/v27.0.0-20261112-r4/Turnip-v27.0.0-20261112-r4-A8xx.zip",
+      "sha256": "930e371adb4e69863a0979cbbfae9d3bdac8aed1e839fe1d30984129ff48da91",
+      "testedGpus": [
+        "840"
+      ],
+      "notes": "Experimental A8xx Turnip (Mesa 27.0.0-devel main of 2026-11-12, Vulkan 1.4.368, whitebelyash turnip/gen8 stack, KGSL) by The412Banner, release v27.0.0-20261112-r4. Metro Exodus on Box64 + bionic reaches its main menu only with this build: DD-Turnip v0.1.1, Turnip Gen8 V37 patched and the 2026-11-04 r3 build die in vkUpdateDescriptorSets (a 64-byte descriptor store past the end of a pool's mapping) within seconds to minutes (RedMagic Astra 2, 2026-12-21). Lower priority than DD-Turnip v0.1.1 so automatic selection on Adreno 840 is unchanged; selected explicitly by the Metro Exodus Box64 preset. The builder's own release notes say its CI builds are not tested on a device."
+    },
+    {
       "id": "DD-Turnip v0.3.4",
       "platform": "android",
       "gpus": [
@@ -148,6 +165,52 @@
       "sha256": "61a9eae797a55dd124c4f1bb73af3d8299804abe89be8471fb97b7f9c5196f1f",
       "testedGpus": [],
       "notes": "Android half of the Droid-Deck bundle (Mesa 27.0.0-devel (baa3113193), release DD-Turnip-v0.8.0 of Droid-Deck/Drivers; the zip also holds a Linux glibc driver), same zip layout as DD-Turnip v0.1.1 and v0.5.0. Not yet measured in SkyNetEmu. Lower priority than DD-Turnip v0.1.1 so automatic selection on Adreno 840 is unchanged; select it explicitly in a shortcut or container. Native Vulkan startup must still validate driver loading and DMA-BUF capabilities."
+    },
+    {
+      "id": "RADV Xclipse (Mesa 27.0.0-devel-1fb017b)",
+      "platform": "android",
+      "gpus": [
+        "xclipse-920",
+        "xclipse-530",
+        "xclipse-940",
+        "xclipse-540",
+        "xclipse-550"
+      ],
+      "minApi": 34,
+      "maxApi": 37,
+      "priority": 100,
+      "dmaBufImport": false,
+      "rendererAuto": false,
+      "nativeBcn": true,
+      "url": "https://github.com/JimVulkan/radv-xclipse/releases/download/v1.9.5/radv-xclipse-27.0.0-devel-1fb017b.zip",
+      "sha256": "fb3e499f9f15ace690423a983f07cb40d7288384895f64a286ba75aed141f216",
+      "testedGpus": [],
+      "notes": "RADV for Samsung Xclipse (Exynos 2200, 1480, 2400, 1580, 1680) by JimVulkan, release v1.9.5, MIT; upstream lists these GPUs as supported. The game's driver only: rendererAuto is false, so the app's screen renderer keeps the phone's driver. nativeBcn turns the wrapper's automatic BCn emulation off, which conflicts with this driver and leaves games black (JimVulkan/radv-xclipse#12). The GPU keys carry the family because Adreno 530, 540 and 550 exist too. Reported working by users; not tested by us on any Exynos device."
+    },
+    {
+      "id": "RADV Xclipse (Mesa 27.0.0-devel-1fb017b)",
+      "platform": "android",
+      "gpus": [
+        "xclipse-950",
+        "xclipse-960"
+      ],
+      "minApi": 34,
+      "maxApi": 37,
+      "priority": 100,
+      "dmaBufImport": false,
+      "rendererAuto": false,
+      "nativeBcn": true,
+      "disabledExtensions": [
+        "VK_KHR_ray_tracing_pipeline",
+        "VK_KHR_ray_query",
+        "VK_KHR_acceleration_structure",
+        "VK_KHR_ray_tracing_maintenance1",
+        "VK_KHR_ray_tracing_position_fetch"
+      ],
+      "url": "https://github.com/JimVulkan/radv-xclipse/releases/download/v1.9.5/radv-xclipse-27.0.0-devel-1fb017b.zip",
+      "sha256": "fb3e499f9f15ace690423a983f07cb40d7288384895f64a286ba75aed141f216",
+      "testedGpus": [],
+      "notes": "The same driver for the Exynos 2500 and 2600. Upstream: ray tracing is exposed on both but hangs the GPU, and on the 960 it can crash the phone, so its extensions are hidden from games. Not tested by us on any Exynos device."
     }
   ]
 }

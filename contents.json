@@ -587,6 +587,26 @@
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/VKD3D/vkd3d-3.0.1-Gamesir.wcp"
   },
   {
+    "id": "renderer-driver-jimvulkan-radv-xclipse-v1.9.5",
+    "name": "RADV Xclipse v1.9.5 for Exynos (JimVulkan, Mesa 27.0.0-devel)",
+    "type": "RendererDriver",
+    "source": "JimVulkan/radv-xclipse",
+    "verName": "RADV-Xclipse-v1.9.5",
+    "verCode": 1,
+    "remoteUrl": "https://github.com/JimVulkan/radv-xclipse/releases/download/v1.9.5/radv-xclipse-27.0.0-devel-1fb017b.zip",
+    "channel": "prerelease",
+    "gpus": [
+      "920",
+      "530",
+      "940",
+      "540",
+      "550",
+      "950",
+      "960"
+    ],
+    "family": "xclipse"
+  },
+  {
     "id": "renderer-driver-stevenmxz-v891.7-v891.7",
     "name": "v891.7 (StevenMXZ v891.7)",
     "type": "RendererDriver",
