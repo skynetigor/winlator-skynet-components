@@ -63,8 +63,9 @@ Automatic renderer selection uses exact Adreno model mappings and Android API ra
 
 Adreno 810 (including Android API 36) maps to **Turnip Gen8 V30**, alongside Adreno 830. [Upstream](https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/gen_8_v30) lists experimental support for both models. The package checksum, Android driver layout, and binary support markers were checked; Steam rendering and DMA-BUF import on an Adreno 810 device remain untested. `testedGpus` stays empty until device validation.
 
-Samsung Xclipse (Exynos) GPUs are named with their family, `xclipse-940`: Adreno 530, 540 and 550 exist too, and an app older than these entries skips an entry it cannot read. They map to **RADV Xclipse** ([JimVulkan/radv-xclipse](https://github.com/JimVulkan/radv-xclipse), MIT, Android 14 or newer). An Exynos with a Mali GPU has no entry and uses the phone's driver. Three optional fields describe a driver:
+Samsung Xclipse (Exynos) GPUs are named with their family, `xclipse-940`: Adreno 530, 540 and 550 exist too, and an app older than these entries skips an entry it cannot read. They map to **RADV Xclipse** ([JimVulkan/radv-xclipse](https://github.com/JimVulkan/radv-xclipse), MIT, Android 14 or newer). An Exynos with a Mali GPU (`mali-g68`) maps to **PanVK** ([JimVulkan/mali-panvk](https://github.com/JimVulkan/mali-panvk), MIT, Android 12 or newer). Neither driver has been tested by us on an Exynos device. Four optional fields describe a driver:
 
+- `socs`: processor families of `socs.json` the entry is limited to. The same Mali GPUs are in MediaTek and other chips, where upstream has open reports of phone reboots, so those keep the phone's driver until their family is added here.
 - `rendererAuto: false`: Auto uses it for games only; the app's screen renderer keeps the phone's driver. Remove it once the renderer is known to work with the driver.
 - `nativeBcn: true`: the driver decodes BCn textures itself, so the wrapper's automatic BCn emulation stays off.
 - `disabledExtensions`: Vulkan extensions hidden from games on these GPUs (ray tracing on the Xclipse 950 and 960 hangs the GPU).

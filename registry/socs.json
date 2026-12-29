@@ -5,7 +5,8 @@
       "family": "snapdragon-8-elite-gen-5",
       "name": "Snapdragon 8 Elite Gen 5",
       "models": [
-        "SM8850"
+        "SM8850",
+        "SM8850P"
       ],
       "gpus": [
         "Adreno (TM) 840"
@@ -42,6 +43,16 @@
       ]
     },
     {
+      "family": "snapdragon-8-gen-1",
+      "name": "Snapdragon 8 Gen 1",
+      "models": [
+        "SM8450"
+      ],
+      "gpus": [
+        "Adreno (TM) 730"
+      ]
+    },
+    {
       "family": "snapdragon-8s-gen-3",
       "name": "Snapdragon 8s Gen 3",
       "models": [
@@ -52,13 +63,237 @@
       ]
     },
     {
-      "family": "snapdragon-8-gen-1",
-      "name": "Snapdragon 8 Gen 1",
+      "family": "dimensity-9500",
+      "name": "Dimensity 9500",
       "models": [
-        "SM8450"
+        "MT6993"
+      ],
+      "gpus": []
+    },
+    {
+      "family": "dimensity-9400",
+      "name": "Dimensity 9400",
+      "models": [
+        "MT6991"
+      ],
+      "gpus": []
+    },
+    {
+      "family": "dimensity-9300",
+      "name": "Dimensity 9300",
+      "models": [
+        "MT6989"
+      ],
+      "gpus": []
+    },
+    {
+      "family": "dimensity-9200",
+      "name": "Dimensity 9200",
+      "models": [
+        "MT6985"
+      ],
+      "gpus": []
+    },
+    {
+      "family": "dimensity-9000",
+      "name": "Dimensity 9000",
+      "models": [
+        "MT6983"
+      ],
+      "gpus": []
+    },
+    {
+      "family": "exynos-2600",
+      "name": "Exynos 2600",
+      "models": [
+        "s5e9965"
       ],
       "gpus": [
-        "Adreno (TM) 730"
+        "Samsung Xclipse 960"
+      ]
+    },
+    {
+      "family": "exynos-2500",
+      "name": "Exynos 2500",
+      "models": [
+        "s5e9955"
+      ],
+      "gpus": [
+        "Samsung Xclipse 950"
+      ]
+    },
+    {
+      "family": "exynos-2400",
+      "name": "Exynos 2400",
+      "models": [
+        "s5e9945"
+      ],
+      "gpus": [
+        "Samsung Xclipse 940"
+      ]
+    },
+    {
+      "family": "exynos-2200",
+      "name": "Exynos 2200",
+      "models": [
+        "s5e9925"
+      ],
+      "gpus": [
+        "Samsung Xclipse 920"
+      ]
+    },
+    {
+      "family": "exynos-1680",
+      "name": "Exynos 1680",
+      "models": [
+        "s5e8865"
+      ],
+      "gpus": [
+        "Samsung Xclipse 550"
+      ]
+    },
+    {
+      "family": "exynos-1580",
+      "name": "Exynos 1580",
+      "models": [
+        "s5e8855"
+      ],
+      "gpus": [
+        "Samsung Xclipse 540"
+      ]
+    },
+    {
+      "family": "exynos-1480",
+      "name": "Exynos 1480",
+      "models": [
+        "s5e8845"
+      ],
+      "gpus": [
+        "Samsung Xclipse 530"
+      ]
+    },
+    {
+      "family": "exynos-2100",
+      "name": "Exynos 2100",
+      "models": [
+        "Exynos 2100",
+        "s5e9840"
+      ],
+      "gpus": [
+        "Mali-G78"
+      ]
+    },
+    {
+      "family": "exynos-1080",
+      "name": "Exynos 1080",
+      "models": [
+        "Exynos 1080",
+        "s5e9815"
+      ],
+      "gpus": [
+        "Mali-G78"
+      ]
+    },
+    {
+      "family": "exynos-990",
+      "name": "Exynos 990",
+      "models": [
+        "Exynos 990",
+        "s5e9830"
+      ],
+      "gpus": [
+        "Mali-G77"
+      ]
+    },
+    {
+      "family": "exynos-1380",
+      "name": "Exynos 1380",
+      "models": [
+        "s5e8835"
+      ],
+      "gpus": [
+        "Mali-G68"
+      ]
+    },
+    {
+      "family": "exynos-1330",
+      "name": "Exynos 1330",
+      "models": [
+        "s5e8535"
+      ],
+      "gpus": [
+        "Mali-G68"
+      ]
+    },
+    {
+      "family": "exynos-1280",
+      "name": "Exynos 1280",
+      "models": [
+        "s5e8825"
+      ],
+      "gpus": [
+        "Mali-G68"
+      ]
+    },
+    {
+      "family": "exynos-9825",
+      "name": "Exynos 9825",
+      "models": [
+        "Exynos 9825"
+      ],
+      "gpus": [
+        "Mali-G76"
+      ]
+    },
+    {
+      "family": "exynos-9820",
+      "name": "Exynos 9820",
+      "models": [
+        "Exynos 9820"
+      ],
+      "gpus": [
+        "Mali-G76"
+      ]
+    },
+    {
+      "family": "exynos-980",
+      "name": "Exynos 980",
+      "models": [
+        "Exynos 980"
+      ],
+      "gpus": [
+        "Mali-G76"
+      ]
+    },
+    {
+      "family": "exynos-880",
+      "name": "Exynos 880",
+      "models": [
+        "Exynos 880"
+      ],
+      "gpus": [
+        "Mali-G76"
+      ]
+    },
+    {
+      "family": "exynos-9611",
+      "name": "Exynos 9611",
+      "models": [
+        "Exynos 9611"
+      ],
+      "gpus": [
+        "Mali-G72"
+      ]
+    },
+    {
+      "family": "exynos-850",
+      "name": "Exynos 850",
+      "models": [
+        "Exynos 850",
+        "s5e3830"
+      ],
+      "gpus": [
+        "Mali-G52"
       ]
     }
   ]

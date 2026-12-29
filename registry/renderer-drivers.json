@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 14,
+  "revision": 15,
   "drivers": [
     {
       "id": "Turnip Gen8 V30",
@@ -211,6 +211,42 @@
       "sha256": "fb3e499f9f15ace690423a983f07cb40d7288384895f64a286ba75aed141f216",
       "testedGpus": [],
       "notes": "The same driver for the Exynos 2500 and 2600. Upstream: ray tracing is exposed on both but hangs the GPU, and on the 960 it can crash the phone, so its extensions are hidden from games. Not tested by us on any Exynos device."
+    },
+    {
+      "id": "PanVK Mali Bifrost and Valhall (kbase) (Mesa 27.0.0-devel-f434375)",
+      "platform": "android",
+      "gpus": [
+        "mali-g52",
+        "mali-g68",
+        "mali-g72",
+        "mali-g76",
+        "mali-g77",
+        "mali-g78"
+      ],
+      "socs": [
+        "exynos-2100",
+        "exynos-1080",
+        "exynos-990",
+        "exynos-1380",
+        "exynos-1330",
+        "exynos-1280",
+        "exynos-9825",
+        "exynos-9820",
+        "exynos-980",
+        "exynos-880",
+        "exynos-9611",
+        "exynos-850"
+      ],
+      "minApi": 31,
+      "maxApi": 37,
+      "priority": 100,
+      "dmaBufImport": false,
+      "rendererAuto": false,
+      "nativeBcn": true,
+      "url": "https://github.com/JimVulkan/mali-panvk/releases/download/v1.7.0/mali-panvk-27.0.0-devel-r11.zip",
+      "sha256": "fb2ddaa2456988e458fc39ece5ede507729c22f138477f481e185d38596b8dc3",
+      "testedGpus": [],
+      "notes": "PanVK for Mali by JimVulkan, release v1.7.0 (r11), MIT. Exynos processors only: the same GPUs are in MediaTek, Unisoc and Kirin chips, where upstream has open reports of phone reboots and failed device creation, so those keep the phone's driver until a processor is added to socs. Upstream tested Exynos 2100, 990, 9820, 1380 and 9611; 1280 has an open report of wrong textures in one game (mali-panvk#52); the others share a tested GPU. Arm's driver is Vulkan 1.1 on an Exynos 1280 in that report, below what DXVK 2 needs. The game's driver only (rendererAuto false). It decodes BCn itself (nativeBcn). Not tested by us on any device."
     }
   ]
 }
