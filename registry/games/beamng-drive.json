@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 34,
+  "revision": 35,
   "id": "beamng-drive",
   "name": "BeamNG.drive",
   "steam": {
@@ -29,6 +29,9 @@
       "noSteam": {
         "default": true,
         "arg": "-nosteam"
+      },
+      "env": {
+        "WRAPPER_BCN_ASTC_BLOCK": "6"
       },
       "extras": {
         "cpuList": "noPrime",
