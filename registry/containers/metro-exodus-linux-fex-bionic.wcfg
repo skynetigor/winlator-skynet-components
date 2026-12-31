@@ -5,7 +5,7 @@
   "components": [],
   "container": {
     "type": "linux",
-    "name": "Shadow of the Tomb Raider, Linux (FEX Performance)",
+    "name": "Metro Exodus, Linux (FEX)",
     "screenSize": "1280x800",
     "fullscreenStretched": false,
     "rendererDriverId": "auto",
@@ -20,13 +20,18 @@
       "linuxFexGl32": "1",
       "linuxGlVendor": "nvidia",
       "linuxTuSysmem": "0",
-      "linuxBionic": "0",
-      "linuxVulkanDriver": "turnip-v26.3.0-20261011-a8xx-linux",
+      "linuxBionic": "1",
+      "linuxVulkanDriver": "auto",
       "linuxGlDriver": "zink",
       "linuxVulkanPresent": "native",
       "linuxTouchscreen": "1",
       "linuxKeyboardButton": "1",
-      "linuxAutoKeyboard": "1"
-    }
-  }
+      "linuxAutoKeyboard": "1",
+      "linuxGpuMemoryMB": "4096",
+      "linuxNoProot": "1",
+      "linuxDirectFex": "1"
+    },
+    "graphicsDriverConfig": "vulkanVersion=1.3;version=;blacklistedExtensions=VK_KHR_acceleration_structure,VK_KHR_deferred_host_operations,VK_KHR_ray_query,VK_KHR_ray_tracing_pipeline,VK_KHR_ray_tracing_maintenance1,VK_KHR_ray_tracing_position_fetch,VK_EXT_memory_budget;maxDeviceMemory=0;presentMode=mailbox;syncFrame=0;disablePresentWait=0;resourceType=auto;bcnEmulation=auto;bcnEmulationType=compute;bcnEmulationCache=0;gpuName=Device"
+  },
+  "revision": 1
 }

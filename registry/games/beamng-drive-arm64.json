@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "revision": 9,
+  "id": "beamng-drive-arm64",
+  "name": "BeamNG.drive (translated ARM64)",
+  "linux": {
+    "executables": [
+      "BinLinuxArm64/BeamNG.drive.x64"
+    ],
+    "defaults": {
+      "executable": "BinLinuxArm64/BeamNG.drive.x64",
+      "noSteam": {
+        "default": true,
+        "arg": "-nosteam"
+      },
+      "extras": {
+        "cpuList": "noPrime",
+        "perfPrimeCores": "0"
+      }
+    }
+  },
+  "versions": [
+    {
+      "id": "0.40",
+      "label": "0.40.x",
+      "preferredPlatform": "linux",
+      "default": true,
+      "status": "works",
+      "notes": "BeamNG's x86-64 Linux program translated ahead of time to ARM64 for Android's C library (no emulator): BinLinuxArm64/BeamNG.drive.x64 beside BinLinux. Runs from the game's folder on shared storage. The game's own UI is shown by the app (web UI extension).",
+      "match": {
+        "versionFile": {
+          "path": "integrity.json",
+          "tail": 256,
+          "regex": "\"version\":\\s*\"([0-9.]+)\"",
+          "from": "0.40",
+          "until": "0.41"
+        }
+      },
+      "linux": {
+        "userData": {
+          "arg": "-userpath",
+          "links": {
+            "current/settings": "userdata/settings",
+            "current/mods": "userdata/mods"
+          }
+        },
+        "resolution": "native",
+        "env": {
+          "SKY_PIN_EXCLUSIVE": "1",
+          "SKY_BNG_INTERNAL_UI": "0",
+          "SKY_WEBUI_STREAM_HZ": "10"
+        },
+        "args": [
+          "-nogfxbindless"
+        ]
+      },
+      "containers": [
+        "beamng-040-linux-lifted-arm64"
+      ],
+      "preferredContainer": "beamng-040-linux-lifted-arm64"
+    },
+    {
+      "id": "0.39",
+      "label": "0.39.4",
+      "preferredPlatform": "linux",
+      "status": "works",
+      "notes": "BeamNG 0.39.4 lifted for Android ARM64. Install the matching private build under BinLinuxArm64 alongside BinLinux.",
+      "match": {
+        "versionFile": {
+          "path": "integrity.json",
+          "tail": 256,
+          "regex": "\"version\":\\s*\"([0-9.]+)\"",
+          "from": "0.39.4",
+          "until": "0.39.5"
+        }
+      },
+      "linux": {
+        "userData": {
+          "arg": "-userpath",
+          "links": {
+            "current/settings": "userdata/settings",
+            "current/mods": "userdata/mods"
+          }
+        },
+        "resolution": "native",
+        "env": {
+          "SKY_WEBUI_STREAM_HZ": "15"
+        },
+        "args": [
+          "-nogfxbindless"
+        ]
+      },
+      "containers": [
+        "beamng-039-linux-lifted-arm64"
+      ],
+      "preferredContainer": "beamng-039-linux-lifted-arm64"
+    }
+  ]
+}

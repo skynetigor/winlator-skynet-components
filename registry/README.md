@@ -1,6 +1,6 @@
 # Registry
 
-What the SkyNetEmu app reads to recognise a game and set it up. The app downloads these files from the `main` branch and keeps each for a few hours (the index and the processor map for 6, the rest for 24), so a change here reaches installed apps on its own. A copy is bundled in every app build (`app/src/main/assets/registry/`) for when there is no network; update it from this folder when you make a release.
+What the SkyNetEmu app reads to recognise a game and set it up. A release of the app downloads these files from the tag of its version (`v0.3.0`), a debug build from its branch, and keeps each for a few hours (the index and the processor map for 6, the rest for 24), so a change here reaches an installed release only with a new version. A copy is bundled in every app build (`app/src/main/assets/registry/`) for when there is no network; update it from this folder when you make a release.
 
 ```
 games.json                 index: [{id, name, steamAppId?, config: "games/<id>.json"}]

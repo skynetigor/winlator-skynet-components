@@ -675,6 +675,12 @@
     "remoteUrl": "https://github.com/JimVulkan/mali-panvk/releases/download/v1.7.0/mali-panvk-27.0.0-devel-r11.zip",
     "channel": "prerelease",
     "gpus": [
+      "g52",
+      "g68",
+      "g72",
+      "g76",
+      "g77",
+      "g78",
       "g720",
       "g925",
       "g1"
@@ -1879,56 +1885,6 @@
       "8xx"
     ],
     "family": "adreno"
-  },
-  {
-    "id": "renderer-driver-droid-deck-dd-turnip-v0.8.0",
-    "name": "DD-Turnip v0.8.0 (Droid-Deck)",
-    "type": "RendererDriver",
-    "source": "Droid-Deck/Drivers",
-    "verName": "DD-Turnip-v0.8.0",
-    "verCode": 1,
-    "remoteUrl": "https://github.com/Droid-Deck/Drivers/releases/download/DD-Turnip-v0.8.0/DD-Turnip-v0.8.0.zip",
-    "channel": "prerelease"
-  },
-  {
-    "id": "renderer-driver-droid-deck-dd-turnip-v0.5.0",
-    "name": "DD-Turnip v0.5.0 (Droid-Deck)",
-    "type": "RendererDriver",
-    "source": "Droid-Deck/Drivers-CI",
-    "verName": "DD-Turnip-v0.5.0",
-    "verCode": 1,
-    "remoteUrl": "https://github.com/Droid-Deck/Drivers-CI/releases/download/DD-Turnip-v0.5.0/DD-Turnip-v0.5.0.zip",
-    "channel": "prerelease"
-  },
-  {
-    "id": "renderer-driver-droid-deck-dd-turnip-v0.3.4",
-    "name": "DD-Turnip v0.3.4 (Droid-Deck)",
-    "type": "RendererDriver",
-    "source": "Droid-Deck/Drivers-CI",
-    "verName": "DD-Turnip-v0.3.4",
-    "verCode": 1,
-    "remoteUrl": "https://github.com/Droid-Deck/Drivers-CI/releases/download/DD-Turnip-v0.3.4/DD-Turnip-v0.3.4.zip",
-    "channel": "prerelease"
-  },
-  {
-    "id": "renderer-driver-droid-deck-dd-turnip-v0.1.1",
-    "name": "DD-Turnip v0.1.1 (Droid-Deck)",
-    "type": "RendererDriver",
-    "source": "Droid-Deck/Drivers-CI",
-    "verName": "DD-Turnip-v0.1.1",
-    "verCode": 1,
-    "remoteUrl": "https://github.com/Droid-Deck/Drivers-CI/releases/download/DD-Turnip-v0.1.1/DD-Turnip-v0.1.1.zip",
-    "channel": "prerelease"
-  },
-  {
-    "id": "renderer-driver-droid-deck-dd-turnip-v0.1.0",
-    "name": "DD-Turnip v0.1.0 (Droid-Deck)",
-    "type": "RendererDriver",
-    "source": "Droid-Deck/Drivers-CI",
-    "verName": "DD-Turnip-v0.1.0",
-    "verCode": 1,
-    "remoteUrl": "https://github.com/Droid-Deck/Drivers-CI/releases/download/DD-Turnip-v0.1.0/DD-Turnip-v0.1.0.zip",
-    "channel": "prerelease"
   },
   {
     "id": "container-beamng-drive-0.20-snapdragon-8-gen-3",

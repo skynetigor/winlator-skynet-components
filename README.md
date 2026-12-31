@@ -4,7 +4,9 @@ Catalog of extra components for Winlator skyNET. The app reads `contents.json` a
 
 Set **Downloadable contents URL** to:
 
-https://raw.githubusercontent.com/skynetigor/winlator-skynet-components/main/contents.json
+https://raw.githubusercontent.com/skynetigor/winlator-skynet-components/release/0.3.0/contents.json
+
+This branch is the list of SkyNetEmu 0.3.0, its default. `main` is the list of 0.2.4 and older: a component for both goes on both branches.
 
 The binaries are **not** stored in git. Each one is a GitHub Release asset, with the source, toolchain, checksums and install notes in the release description. Tags are named `<component>-<version>`.
 
@@ -20,7 +22,7 @@ The binaries are **not** stored in git. Each one is a GitHub Release asset, with
 | `remoteUrl` | Direct download URL of the `.wcp`. |
 | `channel` | Optional: `stable` or `prerelease`; the app shows it as a badge. No badge when absent. |
 | `gpus` | Optional, on `RendererDriver` entries: which GPUs the build is for, as Adreno models (`"840"`) or generations (`"8xx"`, `"6xx"`, `"7xx"`). The app lists a tagged driver only on a matching GPU (the user can still pick "Show all drivers"); an entry without it is shown on every Adreno as "not tested on your GPU". Tag only from what the build's own notes or a test say. |
-| `family` | Optional: the GPU family the entry is for (`adreno` when absent; reserved for `mali` and others). |
+| `family` | Optional: the GPU family the entry is for (`adreno` when absent, `mali`, `xclipse`); `gpus` are then models of that family (`"g720"`). |
 
 ## DXVK 3
 

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "revision": 7,
+  "id": "euro-truck-simulator-2",
+  "name": "Euro Truck Simulator 2",
+  "steam": {
+    "appId": 227300,
+    "installDir": "Euro Truck Simulator 2"
+  },
+  "linux": {
+    "executables": [
+      "bin/linux_x64/eurotrucks2"
+    ],
+    "defaults": {
+      "executable": "bin/linux_x64/eurotrucks2",
+      "args": [],
+      "env": {
+        "FEX_TSOENABLED": "1"
+      },
+      "extras": {
+        "perfCpuHints": "90"
+      },
+      "resolution": "1280x720"
+    }
+  },
+  "defaults": {
+    "args": []
+  },
+  "versions": [
+    {
+      "id": "default",
+      "label": "Steam Linux",
+      "status": "untested",
+      "notes": "Native x86-64 build; its program is bin/linux_x64/eurotrucks2 (the top of the game folder has only data archives). Started through the app's own Steam sign-in with FEX (the route Alien: Isolation uses), because the Steam client library it loads asks for the thread's robust-futex list, which Android's filter kills under Box64. Reaches the New Career screen at about 300 FPS (OpenGL 4.6 through Zink on Turnip) once the X server reports the XKB key names; driving itself is not checked yet.",
+      "default": true,
+      "containers": [
+        "euro-truck-simulator-2-linux-fex-bionic"
+      ],
+      "preferredContainer": "euro-truck-simulator-2-linux-fex-bionic"
+    }
+  ]
+}

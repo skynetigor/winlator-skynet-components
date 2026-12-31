@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "revision": 3,
+  "id": "metro-exodus",
+  "name": "Metro Exodus",
+  "steam": {
+    "appId": 412020,
+    "installDir": "Metro Exodus"
+  },
+  "linux": {
+    "executables": [
+      "MetroExodus"
+    ],
+    "defaults": {
+      "executable": "MetroExodus",
+      "args": [],
+      "env": {},
+      "resolution": "1280x800",
+      "extras": {
+        "lsfgLayer": "0",
+        "linuxTouchMode": "mouse",
+        "simTouchScreen": "0"
+      }
+    }
+  },
+  "versions": [
+    {
+      "id": "default",
+      "label": "Steam Linux (build 6544595)",
+      "status": "untested",
+      "notes": "Native x86-64 Vulkan port by 4A Games (the original game; the Enhanced Edition has no Linux build), Steam build 6544595. Steam starts the ELF itself (SteamStub needs the client). The profile makes the app select its own compatibility tool: with Steam's default the client chains FEX-Emu, the soldier runtime and scout and the game exits at once with no line in steam-game-launch.log. Preferred: Box64 0.4.5 on Android, which reaches the MAIN MENU on a RedMagic Astra 2 (2026-12-21): about 6 minutes of loading (the key-art screen at 7-10 FPS), then NEW GAME / CONTINUE at about 42 FPS with blocky light-tile artifacts; no game was started. It needs: Box64 upstream main (the shipped 0.4.4 corrupts the game's animation data), the Mesa Turnip v27.0.0-20261112-r4-A8xx driver (DD-Turnip v0.1.1, Gen8 V37 and the 2026-11-04 build die in vkUpdateDescriptorSets), the COMPATIBILITY preset (the Performance preset lost a run to a race in the game's heap), a preload that zero-fills the game's own heap, a glob wrapper, and an Android SIGSYS handler that answers get_robust_list the way desktop Linux does (the Steam client's steamclient.so asserts on it since 2026-12-21; without it the game dies silently, exit 139, right after SteamAPI_Init). The LSFG layer stays off (its 4-image swapchain overruns the game's 3-slot array), mouse touch mode (native taps do not reach the game); the GPU budget is 4096 MB. Heavy on RAM (up to 86 %). The startup videos play (the intro ran at 30 FPS) and do not block start-up; in one run with them in place the menu scene stayed black (cursor and 98 % GPU load showed it running), in the runs with them renamed the scene rendered with artifacts, so rendering varies from run to run. Fallback: Android FEX 2610: reaches Vulkan start-up and then dies in the Turnip driver on every build tried. See docs/linux-game-fixes.md in the companion repository (Metro Exodus, 2026-12-21).",
+      "default": true,
+      "containers": [
+        "metro-exodus-linux-box64-bionic",
+        "metro-exodus-linux-fex-bionic"
+      ],
+      "preferredContainer": "metro-exodus-linux-box64-bionic",
+      "testedOn": "RedMagic Astra 2 (NP06J), Adreno 840, Android 16 (2026-12-21)"
+    }
+  ]
+}

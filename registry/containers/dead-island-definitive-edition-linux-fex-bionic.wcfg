@@ -5,12 +5,12 @@
   "components": [],
   "container": {
     "type": "linux",
-    "name": "Tomb Raider (2013), Linux (FEX Performance + TSO)",
-    "screenSize": "native",
+    "name": "Dead Island Definitive Edition, Linux (FEX)",
+    "screenSize": "1280x720",
     "fullscreenStretched": true,
     "rendererDriverId": "auto",
     "linuxRuntime": "bannerlator-r9",
-    "envVars": "FEX_TSOENABLED=1",
+    "envVars": "FEX_TSOENABLED=1 FEX_X87REDUCEDPRECISION=0",
     "extraData": {
       "linuxEmulator": "fex",
       "linuxEmulatorId": "fex-2610",
@@ -19,14 +19,18 @@
       "linuxFexThunks": "1",
       "linuxFexGl32": "1",
       "linuxGlVendor": "nvidia",
-      "linuxTuSysmem": "0",
-      "linuxBionic": "0",
-      "linuxVulkanDriver": "turnip-v26.3.0-20261011-a8xx-linux",
+      "linuxTuSysmem": "1",
+      "linuxBionic": "1",
+      "linuxVulkanDriver": "auto",
       "linuxGlDriver": "zink",
       "linuxVulkanPresent": "native",
       "linuxTouchscreen": "1",
       "linuxKeyboardButton": "1",
-      "linuxAutoKeyboard": "1"
-    }
-  }
+      "linuxAutoKeyboard": "1",
+      "linuxNoProot": "1",
+      "linuxDirectFex": "1"
+    },
+    "graphicsDriverConfig": "vulkanVersion=1.3;version=;blacklistedExtensions=;maxDeviceMemory=0;presentMode=mailbox;syncFrame=0;disablePresentWait=0;resourceType=auto;bcnEmulation=auto;bcnEmulationType=compute;bcnEmulationCache=0;gpuName=Device"
+  },
+  "revision": 1
 }

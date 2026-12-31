@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "counter-strike-source",
+ "name": "Counter-Strike: Source",
+ "steam": {
+  "appId": 240,
+  "installDir": "Counter-Strike Source"
+ },
+ "linux": {
+  "executables": [
+   "cstrike.sh",
+   "cstrike_linux64"
+  ],
+  "defaults": {
+   "executable": "cstrike.sh",
+   "args": [],
+   "env": {
+    "FEX_TSOENABLED": "1"
+   },
+   "resolution": "1280x720"
+  }
+ },
+ "defaults": {
+  "args": []
+ },
+ "versions": [
+  {
+   "id": "default",
+   "label": "Steam Linux (64-bit)",
+   "status": "untested",
+   "notes": "Native 64-bit Linux build; cstrike.sh starts cstrike_linux64. Checked on a RedMagic Astra 2 (2026-12-30, build 27426680): main menu and de_dust2 at about 350-400 FPS without bots. Online matches, sound and long sessions are untested. The older 32-bit build of the previous_build branch cannot run this way.",
+   "default": true,
+   "containers": [
+    "counter-strike-source-linux-fex-bionic"
+   ],
+   "preferredContainer": "counter-strike-source-linux-fex-bionic"
+  }
+ ]
+}

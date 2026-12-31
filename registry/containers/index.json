@@ -5,23 +5,18 @@
       "id": "proton9-x64-box64-turnip-gen8",
       "name": "Snapdragon 8 Gen 3",
       "file": "containers/proton9-x64-box64-turnip-gen8.wcfg",
-      "description": "Proton 9.0 x86_64, Box64 0.4.4, DXVK 2.7.1 gplasync, Turnip Gen8 V36.",
-      "socs": [
-        "snapdragon-8-gen-3"
-      ],
+      "description": "Proton 9.0 x86_64, Box64 0.4.4, DXVK 2.7.1 gplasync, the Turnip driver the app picks for the GPU.",
       "channel": "stable",
       "tags": [
-        "Snapdragon 8 Gen 3",
         "Turnip",
         "Box64"
       ]
     },
     {
       "id": "proton9-x64-box64-zink-turnip263",
-      "name": "Zink + Turnip 26.3, 50 fps cap",
+      "name": "Zink, 50 fps cap",
       "file": "containers/proton9-x64-box64-zink-turnip263.wcfg",
-      "description": "Proton 9.0 x86_64, Box64 0.4.2, DXVK 2.6-2 gplasync, Zink with Turnip 26.3.0-R4 (OneUI). 50 fps cap, FPS counter on.",
-      "socs": [],
+      "description": "Proton 9.0 x86_64, Box64 0.4.2, DXVK 2.6-2 gplasync, Zink with the Turnip driver the app picks for the GPU. 50 fps cap, FPS counter on.",
       "channel": "stable",
       "tags": [
         "Zink",
@@ -34,16 +29,10 @@
       "id": "proton11-x64-box64-turnip-stable",
       "name": "Galaxy Z Fold8 Ultra, stable",
       "file": "containers/proton11-x64-box64-turnip-stable.wcfg",
-      "description": "The most stable setup tried on a Galaxy Z Fold8 Ultra (12 GB / 512 GB): West Coast and Italy load well. Proton 11.0-2 x86_64, Box64 0.4.4, DXVK 2.6-2 gplasync, Turnip Gen8 V36, CPU cores 4-7.",
-      "socs": [
-        "snapdragon-8-elite-gen-5"
-      ],
+      "description": "The most stable setup tried on a Galaxy Z Fold8 Ultra (12 GB / 512 GB): West Coast and Italy load well. Proton 11.0-2 x86_64, Box64 0.4.4, DXVK 2.6-2 gplasync, the Turnip driver the app picks for the GPU, CPU cores 4-7.",
       "channel": "stable",
       "tags": [
         "Stable",
-        "Galaxy Z Fold8 Ultra",
-        "Snapdragon 8 Elite Gen 5",
-        "12 GB RAM",
         "Proton 11",
         "Box64",
         "Turnip"
@@ -54,19 +43,14 @@
     },
     {
       "id": "cachyos-x64-box64-dd-turnip",
-      "name": "CachyOS Wine + DD-Turnip, DXVK 3.1.1",
+      "name": "CachyOS Wine, DXVK 3.1.1",
       "file": "containers/cachyos-x64-box64-dd-turnip.wcfg",
-      "description": "Runs well on a Galaxy Z Fold8 Ultra. CachyOS Wine 11.0 rebuilt for Android (downloaded automatically), DD-Turnip v0.1.1 with 4096 MB reported memory and a GTX 1060 name, DXVK 3.1.1, Box64 0.4.4, alsa audio, 1280x720.",
-      "socs": [
-        "snapdragon-8-elite-gen-5"
-      ],
+      "description": "Runs well on a Galaxy Z Fold8 Ultra. CachyOS Wine 11.0 rebuilt for Android (downloaded automatically), the Turnip driver the app picks for the GPU, 4096 MB reported memory and a GTX 1060 name, DXVK 3.1.1, Box64 0.4.4, alsa audio, 1280x720.",
       "channel": "stable",
       "tags": [
         "CachyOS Wine",
-        "DD-Turnip",
         "DXVK 3.1.1",
-        "Box64",
-        "Galaxy Z Fold8 Ultra"
+        "Box64"
       ],
       "testedOn": [
         "Samsung Galaxy Z Fold8 Ultra (SM-F976B)"
@@ -74,134 +58,24 @@
     },
     {
       "id": "cachyos-arm64ec-box64-dd-turnip",
-      "name": "CachyOS Wine ARM64EC + DD-Turnip, DXVK 3.1.1",
+      "name": "CachyOS Wine ARM64EC, DXVK 3.1.1",
       "file": "containers/cachyos-arm64ec-box64-dd-turnip.wcfg",
-      "description": "Experimental, not tested on a device yet. CachyOS Wine 11.0 ARM64EC build for Android (downloaded automatically), DD-Turnip v0.1.1 with 2048 MB reported memory and a GTX 1060 name, DXVK 3.1.1 gplasync ARM64EC, Box64 0.4.4, all 8 CPU cores, alsa audio, 1280x720. BeamNG 0.39 picks the D3D12 backend by default; this config has no VKD3D, so add -gfx dx11 to the game arguments or install VKD3D-Proton.",
-      "socs": [],
+      "description": "Experimental, not tested on a device yet. CachyOS Wine 11.0 ARM64EC build for Android (downloaded automatically), the Turnip driver the app picks for the GPU, 2048 MB reported memory and a GTX 1060 name, DXVK 3.1.1 gplasync ARM64EC, Box64 0.4.4, all 8 CPU cores, alsa audio, 1280x720. BeamNG 0.39 picks the D3D12 backend by default; this config has no VKD3D, so add -gfx dx11 to the game arguments or install VKD3D-Proton.",
       "channel": "prerelease",
       "tags": [
         "Experimental",
         "CachyOS Wine",
         "ARM64EC",
-        "DD-Turnip",
         "DXVK 3.1.1",
         "Box64"
       ]
     },
     {
-      "id": "proton9-x64-box64-zink-dxvk231",
-      "name": "Zink + DXVK 2.3.1, 1024x768",
-      "file": "containers/proton9-x64-box64-zink-dxvk231.wcfg",
-      "description": "Runs at Ultra graphics on a Galaxy Z Fold8 Ultra. Proton 9.0 x86_64, Box64 0.4.4 (PERFORMANCE), DXVK 2.3.1, Zink on the system Vulkan driver, 1024x768. Frame generation is left off: in our logs it crashed the game when the swapchain was created.",
-      "socs": [],
-      "channel": "stable",
-      "tags": [
-        "Ultra settings",
-        "Galaxy Z Fold8 Ultra",
-        "Zink",
-        "DXVK 2.3.1",
-        "Proton 9",
-        "Box64",
-        "1024x768"
-      ],
-      "testedOn": [
-        "Samsung Galaxy Z Fold8 Ultra (SM-F976B)"
-      ]
-    },
-    {
-      "id": "beamng-040-linux-box64-r3",
-      "name": "BeamNG 0.40 — Linux, Box64",
+      "id": "tomb-raider-2013-linux-fex-bionic",
+      "name": "Linux, FEX",
       "platform": "linux",
-      "file": "containers/beamng-040-linux-box64-r3.wcfg",
-      "description": "Native Linux BeamNG 0.40 with Box64 0.4.4-r4 (shared read-only ELF segments, thread cleanup fix) and Performance preset, Turnip 26.3 for Adreno 8xx, Zink, native Vulkan output, and a 2048 MB GPU memory budget. Touchpad input; frame generation off. Map loading verified on Snapdragon 8 Elite Gen 5; broader stability is experimental.",
-      "socs": [
-        "snapdragon-8-elite-gen-5"
-      ],
-      "channel": "prerelease",
-      "tags": [
-        "Linux",
-        "BeamNG 0.40",
-        "Box64",
-        "Performance",
-        "Turnip",
-        "Zink",
-        "2048 MB GPU"
-      ],
-      "testedOn": [
-        "Samsung Galaxy Z Fold8 Ultra (SM-F976B)"
-      ]
-    },
-    {
-      "id": "beamng-linux-box64-performance",
-      "name": "Linux, Box64 Performance",
-      "platform": "linux",
-      "file": "containers/beamng-linux-box64-performance.wcfg",
-      "description": "The Linux build of BeamNG.drive run through Box64 0.4.4 with the Performance preset, on the Linux runtime with Turnip 26.3 for Adreno 8xx and Zink. The program can stay on shared storage (no copy).",
-      "socs": [
-        "snapdragon-8-elite",
-        "snapdragon-8-elite-gen-5"
-      ],
-      "channel": "stable",
-      "tags": [
-        "Linux",
-        "Box64",
-        "Performance",
-        "Turnip",
-        "Zink"
-      ]
-    },
-    {
-      "id": "beamng-040-windows-arm64-proton9-dd-turnip-device",
-      "name": "BeamNG 0.40 — Windows ARM64 native (experimental)",
-      "platform": "windows",
-      "file": "containers/beamng-040-windows-arm64-proton9-dd-turnip-device.wcfg",
-      "description": "Experimental Windows ARM64 build with Proton 9 ARM64EC and DD-Turnip v0.1.1, native Vulkan, the current device GPU identity, Wine built-in libraries, ALSA audio and a 1280x720 desktop. Proton 9 previously loaded GridMapv2 on Snapdragon 8 Elite Gen 5. Standard Proton 11 and CachyOS 11 failed during Vulkan device creation on that device; retain Proton 9 for now.",
-      "socs": [
-        "snapdragon-8-elite-gen-5"
-      ],
-      "channel": "prerelease",
-      "tags": [
-        "Windows ARM64",
-        "Native",
-        "Vulkan",
-        "Proton 9",
-        "DD-Turnip",
-        "Experimental"
-      ],
-      "testedOn": [
-        "Samsung Galaxy Z Fold8 Ultra (SM-F976B)"
-      ],
-      "windowsArchitecture": "arm64"
-    },
-    {
-      "id": "beamng-linux-box64-adreno735-performance",
-      "name": "Linux, Adreno 735 / POCO F6",
-      "platform": "linux",
-      "file": "containers/beamng-linux-box64-adreno735-performance.wcfg",
-      "description": "Linux BeamNG with Box64 Performance, Mesa Turnip 26.2.2 for Adreno 735, Zink and native Vulkan output. Android renderer Auto selects Turnip 26.2.0-R8. Source/binary GPU support verified; device gameplay remains unverified.",
-      "socs": [
-        "snapdragon-8s-gen-3"
-      ],
-      "channel": "prerelease",
-      "tags": [
-        "Linux",
-        "Adreno 735",
-        "POCO F6",
-        "Box64",
-        "Turnip",
-        "Zink"
-      ],
-      "testedOn": []
-    },
-    {
-      "id": "tomb-raider-2013-linux-fex-performance",
-      "name": "Linux, FEX Performance + TSO",
-      "platform": "linux",
-      "file": "containers/tomb-raider-2013-linux-fex-performance.wcfg",
-      "description": "Tomb Raider (2013), native 32-bit Steam build 9573671. FEX 2610 Performance with TSO enabled, Ubuntu 24.04 rootfs, 32-bit OpenGL thunk, NVIDIA vendor override, Zink and Turnip 26.3 for Adreno 8xx. Startup and an in-game scene checked on SM-F976B; long-session stability is untested. Keep the game in the container's internal storage.",
-      "socs": [
-        "snapdragon-8-elite-gen-5"
-      ],
+      "file": "containers/tomb-raider-2013-linux-fex-bionic.wcfg",
+      "description": "Tomb Raider (2013), native 32-bit Steam build 9573671, run by Android FEX 2610 directly (Performance preset with TSO on: without it the screen stayed black). OpenGL through the root filesystem's 32-bit Zink and the 32-bit Vulkan thunk on the Turnip driver the app picks for the GPU, reported to the game as an NVIDIA card. The game may sit in a Steam library on shared storage.",
       "channel": "stable",
       "tags": [
         "Linux",
@@ -213,81 +87,306 @@
       ],
       "testedOn": [
         "Samsung Galaxy Z Fold8 Ultra (SM-F976B)"
-      ]
+      ],
+      "gpuDriver": "turnip"
     },
     {
-      "id": "shadow-of-the-tomb-raider-linux-fex-performance",
-      "name": "Linux, FEX Performance",
+      "id": "shadow-of-the-tomb-raider-linux-fex-bionic",
+      "name": "Linux, FEX (experimental)",
       "platform": "linux",
-      "file": "containers/shadow-of-the-tomb-raider-linux-fex-performance.wcfg",
-      "description": "Shadow of the Tomb Raider, native x86-64 Steam build 11668867. FEX 2610 Performance, Ubuntu 24.04 rootfs, 64-bit Vulkan thunks, NVIDIA vendor override, Zink and Turnip 26.3 for Adreno 8xx, native Vulkan output, 1280x800. Gameplay, gamepad and memory fixes checked on SM-F976B; long-session stability is untested. Keep the game in the container's internal storage.",
-      "socs": [
-        "snapdragon-8-elite-gen-5"
-      ],
+      "file": "containers/shadow-of-the-tomb-raider-linux-fex-bionic.wcfg",
+      "description": "Shadow of the Tomb Raider, native x86-64 Steam build 11668867, run by Android FEX 2610 (Performance preset) directly. Android Vulkan thunks, the Turnip driver the app chooses for the GPU (Turnip Gen8 V37 patched on Adreno 840), native Vulkan output, 2 GB reported GPU budget, 1280x800. The game reaches its menus and gameplay on a RedMagic Astra 2 (Android 16, Adreno 840): 72-75 FPS in the main menu at 1280x720 on the lowest preset, cold start. Turnip builds from DD-Turnip v0.1.1 to Gen8 V38 behave alike; the stock Qualcomm driver crashes the game. The first run after changing the graphics settings compiles shaders and is slow. Needs the app build with the direct FEX bridge for Shadow and its /tmp and /dev/shm path mapping. Long sessions and Steam cloud/overlay behaviour are untested.",
       "channel": "stable",
       "tags": [
         "Linux",
         "FEX",
         "64-bit",
         "Vulkan",
-        "Turnip"
+        "Turnip",
+        "Experimental"
       ],
       "testedOn": [
-        "Samsung Galaxy Z Fold8 Ultra (SM-F976B)"
+        "RedMagic Astra 2 Gaming Tablet (SM8850P), Android 16"
       ]
     },
     {
-      "id": "beamng-linux-box64-adreno730-performance",
-      "name": "Linux, Adreno 730 / Snapdragon 8 Gen 1",
+      "id": "metro-exodus-linux-box64-bionic",
+      "name": "Linux, Box64 (experimental)",
       "platform": "linux",
-      "file": "containers/beamng-linux-box64-adreno730-performance.wcfg",
-      "description": "BeamNG Linux profile with Box64 Performance, the A6xx/A7xx Mesa Turnip v27.0.0-20261024-r6 Linux driver and Android Turnip v26.3.0-R6 selected through Renderer Auto. GPU support is present in the driver package; testing on an Adreno 730 device is pending.",
-      "socs": [
-        "snapdragon-8-gen-1"
-      ],
-      "channel": "prerelease",
+      "file": "containers/metro-exodus-linux-box64-bionic.wcfg",
+      "description": "Metro Exodus, native x86-64 Vulkan Steam build 6544595, run by Android Box64 0.4.5 (upstream main with the app's Android patches, shipped with the app for this game) directly, COMPATIBILITY preset, the Mesa Turnip v27.0.0-20261112-r4-A8xx driver (the only Turnip that does not crash in vkUpdateDescriptorSets), 4 GB reported GPU budget, 1280x800. Reaches the main menu on a RedMagic Astra 2 (Adreno 840) after about 6 minutes of loading, at about 42 FPS with blocky light-tile rendering artifacts; nothing beyond the menu was tried. Heavy on RAM (up to 86 %). The FEX container dies in the Turnip driver and is kept as the fallback.",
+      "channel": "stable",
       "tags": [
         "Linux",
-        "Adreno 730",
-        "Snapdragon 8 Gen 1",
         "Box64",
+        "64-bit",
+        "Vulkan",
         "Turnip",
-        "Zink"
+        "Experimental"
+      ],
+      "testedOn": [
+        "RedMagic Astra 2 Gaming Tablet (SM8850P), Android 16"
+      ]
+    },
+    {
+      "id": "metro-exodus-linux-fex-bionic",
+      "name": "Linux, FEX (experimental)",
+      "platform": "linux",
+      "file": "containers/metro-exodus-linux-fex-bionic.wcfg",
+      "description": "Metro Exodus, native x86-64 Vulkan Steam build, run by Android FEX 2610 (Performance preset) directly. Android Vulkan thunks, the Turnip driver the app chooses for the GPU, native Vulkan output, 2 GB reported GPU budget, 1280x800. Same settings as the Tomb Raider ports; not yet verified past the launch.",
+      "channel": "stable",
+      "tags": [
+        "Linux",
+        "FEX",
+        "64-bit",
+        "Vulkan",
+        "Turnip",
+        "Experimental"
       ],
       "testedOn": []
     },
     {
-      "id": "beamng-linux-box64-adreno740-performance",
-      "name": "Linux, Adreno 740 / Snapdragon 8 Gen 2",
+      "id": "beamng-linux-box64-performance",
+      "name": "Linux, Box64 Performance",
       "platform": "linux",
-      "file": "containers/beamng-linux-box64-adreno740-performance.wcfg",
-      "description": "BeamNG Linux profile with Box64 Performance, Mesa Turnip 26.2.2 for Adreno 740 (the Linux driver mapped to this GPU), Zink and native Vulkan output. Android renderer Auto selects Turnip 26.2.0-R8. Both packages contain FD740; testing on an Adreno 740 device is pending.",
-      "socs": [
-        "snapdragon-8-gen-2"
-      ],
-      "channel": "prerelease",
+      "file": "containers/beamng-linux-box64-performance.wcfg",
+      "description": "The Linux build of BeamNG.drive run through Box64 0.4.4 with the Performance preset, on the Linux runtime with the Turnip driver the app picks for the GPU (Turnip 26.3 on Adreno 8xx) and Zink. The program can stay on shared storage (no copy).",
+      "channel": "stable",
       "tags": [
         "Linux",
-        "Adreno 740",
-        "Snapdragon 8 Gen 2",
         "Box64",
+        "Performance",
         "Turnip",
         "Zink"
       ],
-      "testedOn": []
+      "gpuDriver": "turnip"
     },
     {
-      "id": "beamng-039-linux-fex-bionic",
-      "name": "BeamNG 0.39 - Linux, FEX + bionic (experimental)",
-      "platform": "linux",
-      "file": "containers/beamng-039-linux-fex-bionic.wcfg",
-      "description": "Optional native Linux 0.39.4 preset for Adreno 840: FEX 2610 Intermediate, bionic/direct execution, Vulkan thunks, sysmem, native Vulkan, 1280x720, TSO off and full x87 precision. Renderer Auto selects DD-Turnip v0.1.1. Gridmap and West Coast driving verified; FPS varies and freezes remain. Requires the updated app with BeamNG FEX+bionic fixes and executable-only staging (~437 MiB internally for the tested build, resources stay shared). Other phones and long-session stability are unverified; TSO off trades memory-ordering guarantees for performance.",
-      "socs": ["snapdragon-8-elite-gen-5"],
-      "gpus": ["Adreno 840"],
+      "id": "beamng-040-windows-arm64-proton9-dd-turnip-device",
+      "name": "BeamNG 0.40 — Windows ARM64 native (experimental)",
+      "platform": "windows",
+      "file": "containers/beamng-040-windows-arm64-proton9-dd-turnip-device.wcfg",
+      "description": "Experimental Windows ARM64 build with Proton 9 ARM64EC and the Turnip driver the app picks for the GPU, native Vulkan, the current device GPU identity, Wine built-in libraries, ALSA audio and a 1280x720 desktop. Proton 9 previously loaded GridMapv2 on Snapdragon 8 Elite Gen 5. Standard Proton 11 and CachyOS 11 failed during Vulkan device creation on that device; retain Proton 9 for now.",
       "channel": "prerelease",
-      "tags": ["Linux", "BeamNG 0.39", "FEX", "bionic", "Experimental"],
-      "testedOn": ["Samsung Galaxy Z Fold8 Ultra (SM-F976B), BeamNG 0.39.4"]
+      "tags": [
+        "Windows ARM64",
+        "Native",
+        "Vulkan",
+        "Proton 9",
+        "Experimental"
+      ],
+      "testedOn": [
+        "Samsung Galaxy Z Fold8 Ultra (SM-F976B)"
+      ],
+      "windowsArchitecture": "arm64"
+    },
+    {
+      "id": "beamng-040-linux-fex-bionic-960x544",
+      "name": "BeamNG 0.40 - Linux, FEX, 960x544",
+      "platform": "linux",
+      "file": "containers/beamng-040-linux-fex-bionic-960x544.wcfg",
+      "description": "BeamNG 0.40.x native Linux build, the configuration measured on West Coast (0.40.4.0): FEX 2610 Performance (TSO off), run directly, Vulkan thunks, Turnip driver chosen by the app for the GPU (Turnip Gen8 V37 patched on Adreno 840) for the renderer and the game, native Vulkan output, 960x544 with the app upscaler, post effects and frame generation off, sysmem off, GPU memory 8192 MB. Set BeamNG's own graphics to the Lowest preset with a 960 544 resolution and a settings file whose lastVersion matches the game (about 73 FPS average, 45 for the 1% low, on a Redmagic Astra 2; the same drive on 0.39.4 gave about 101). On the same tablet Box64 0.4.4-r3 (Performance) gave 27 FPS in its only valid run and failed in most launches (CEF UI crash, a pickup that never moves, corrupt floating point in the game's Lua with STRONGMEM=3); Box64 r4, which the Box64 preset selects, was not tested there. Some launches die at startup (1 of 4 on FEX). After a game version change BeamNG's folder cleanup removes the app's LuaJIT-off extension, so the first launch is slow (several minutes of loading). A GPU device loss that crashed SystemUI was seen during tests. TSO off relaxes x86 memory ordering. Long sessions and other phones are untested.",
+      "channel": "prerelease",
+      "tags": [
+        "Linux",
+        "BeamNG 0.40",
+        "FEX",
+        "Experimental"
+      ],
+      "testedOn": [
+        "Redmagic Astra 2 (SM8850P, Android 16), BeamNG 0.40.4"
+      ]
+    },
+    {
+      "id": "beamng-039-linux-fex-bionic-960x544",
+      "name": "BeamNG 0.39 - Linux, FEX, 960x544",
+      "platform": "linux",
+      "file": "containers/beamng-039-linux-fex-bionic-960x544.wcfg",
+      "description": "BeamNG 0.39.4 native Linux build, the configuration measured on West Coast: FEX 2610 Performance (TSO off), run directly, Vulkan thunks, Turnip driver chosen by the app for the GPU (Turnip Gen8 V37 patched on Adreno 840) for the renderer and the game, native Vulkan output, 960x544 with the app upscaler, post effects and frame generation off, sysmem off, GPU memory 8192 MB. Set BeamNG's own graphics to the Lowest preset with a 960 544 resolution (about 100-110 FPS average on a Redmagic Astra 2 and a Z Fold8 Ultra, 1% lows 50-66) or to the Steam Deck preset (about 50 FPS on both). With 3 traffic cars about 80-90 FPS with 1% lows near 12. The game starts from shared storage. Some launches die at startup (exit 133, a CEF startup race: 3 of about 10 on the Fold, 1 of about 10 on the tablet) and one Fold run froze after a Vulkan transfer-queue error; TSO off relaxes x86 memory ordering. Long sessions are untested.",
+      "channel": "prerelease",
+      "tags": [
+        "Linux",
+        "BeamNG 0.39",
+        "FEX",
+        "Experimental"
+      ],
+      "testedOn": [
+        "Redmagic Astra 2 (SM8850P, Android 16), BeamNG 0.39.4",
+        "Samsung Galaxy Z Fold8 Ultra (SM-F976B, Android 17), BeamNG 0.39.4"
+      ]
+    },
+    {
+      "id": "alien-isolation-linux-fex-bionic",
+      "name": "Linux, FEX (experimental)",
+      "platform": "linux",
+      "file": "containers/alien-isolation-linux-fex-bionic.wcfg",
+      "description": "Alien: Isolation, native x86-64 Steam build 4940658, run by Android FEX 2610 directly. TSO on (FEX_TSOENABLED=1), as the Performance preset with TSO off left the game waiting on a forked process. The game may sit in a Steam library on shared storage: the Android FEX maps its files without PROT_EXEC, which that noexec storage otherwise refuses. The direct bridge takes the game's legacy libraries (libpcre 3, SDL2_image, libidn, librtmp, libldap and the Heimdal Kerberos libraries) from the Steam Linux Runtime (scout). Turnip sysmem on, Zink over the Android Vulkan thunk, the Turnip driver the app chooses for the GPU (Turnip Gen8 V37 patched on Adreno 840), native Vulkan output, 1280x720. Checked on a RedMagic Astra 2 (Android 16, Adreno 840) on 2026-11-11: the game starts from a Steam library on shared storage and renders its opening scene; gameplay, frame rate and long-session stability are untested. Needs the app build with the Alien: Isolation entry of the direct FEX bridge.",
+      "channel": "stable",
+      "tags": [
+        "Linux",
+        "FEX",
+        "64-bit",
+        "Zink",
+        "Turnip",
+        "Experimental"
+      ],
+      "testedOn": [
+        "RedMagic Astra 2 Gaming Tablet (SM8850P), Android 16"
+      ]
+    },
+    {
+      "id": "euro-truck-simulator-2-linux-fex-bionic",
+      "name": "Linux, FEX (experimental)",
+      "platform": "linux",
+      "file": "containers/euro-truck-simulator-2-linux-fex-bionic.wcfg",
+      "description": "Euro Truck Simulator 2, native x86-64 Steam build, run by Android FEX 2610 directly (the Box64 route dies of SIGSEGV after the Steam client library loads). TSO on (FEX_TSOENABLED=1), Turnip sysmem on, OpenGL 4.6 through Zink on the Turnip driver the app chooses for the GPU, 1280x720. Checked on a RedMagic Astra 2 (Android 16, Adreno 840) on 2026-12-28: the game starts from a Steam library on shared storage and reaches its career menu at about 300 FPS; driving, sound and input are untested. Needs the app build with the Euro Truck Simulator 2 adapter and the X server's XKB key names.",
+      "channel": "stable",
+      "tags": [
+        "Linux",
+        "FEX",
+        "64-bit",
+        "Zink",
+        "Turnip",
+        "Experimental"
+      ],
+      "testedOn": [
+        "RedMagic Astra 2 Gaming Tablet (SM8850P), Android 16"
+      ]
+    },
+    {
+      "id": "dead-island-definitive-edition-linux-fex-bionic",
+      "name": "Linux, FEX (experimental)",
+      "platform": "linux",
+      "file": "containers/dead-island-definitive-edition-linux-fex-bionic.wcfg",
+      "description": "Dead Island Definitive Edition, native x86-64 Steam build 1837542, run by Android FEX 2610 directly. TSO on (FEX_TSOENABLED=1, full x87 precision): with the Performance preset's TSO off the game freezes in its intro cutscene on a RedMagic Astra 2. Turnip sysmem on (needed to avoid rendering artifacts, found by testing on the tablet), Zink over the Android Vulkan thunk, the Turnip driver the app chooses for the GPU (Turnip Gen8 V37 patched on Adreno 840), native Vulkan output, 1280x720 with the fit mode. The game runs without a working Steam API (its Steam IPC is left off). Intro, loading and gameplay checked on a RedMagic Astra 2 (Android 16, Adreno 840): 76 FPS in the first outdoor scene; long-session stability is untested. Needs the app build with the direct FEX bridge for Dead Island and its /tmp path mapping.",
+      "channel": "stable",
+      "tags": [
+        "Linux",
+        "FEX",
+        "64-bit",
+        "Zink",
+        "Turnip",
+        "Experimental"
+      ],
+      "testedOn": [
+        "RedMagic Astra 2 Gaming Tablet (SM8850P), Android 16"
+      ]
+    },
+    {
+      "id": "rise-of-the-tomb-raider-linux-fex-bionic",
+      "name": "Linux, FEX (experimental)",
+      "platform": "linux",
+      "file": "containers/rise-of-the-tomb-raider-linux-fex-bionic.wcfg",
+      "description": "Rise of the Tomb Raider, native x86-64 Steam build 9575745, run by Android FEX 2610 (Performance preset, TSO on, full x87 precision) directly. Android Vulkan thunks, the Turnip driver the app chooses for the GPU (Turnip Gen8 V37 patched on Adreno 840), Turnip sysmem, native Vulkan output, 1280x720. The game does not get a working Steam API in this mode (its Steam IPC is left off: with it the game exits on a broken pipe to the client). Reaches the main menu on a RedMagic Astra 2 (Android 16, Adreno 840): 2 of 3 launches stayed up, the third exited 139 early. Gameplay, FPS and black rendering artifacts are not checked. Needs the app build with the direct FEX bridge and its /tmp path mapping.",
+      "channel": "stable",
+      "tags": [
+        "Linux",
+        "FEX",
+        "64-bit",
+        "Vulkan",
+        "Turnip",
+        "Experimental"
+      ],
+      "testedOn": [
+        "RedMagic Astra 2 Gaming Tablet (SM8850P), Android 16"
+      ]
+    },
+    {
+      "id": "counter-strike-2-linux-fex-bionic",
+      "name": "Linux, FEX, 8 cores (experimental)",
+      "platform": "linux",
+      "file": "containers/counter-strike-2-linux-fex-bionic.wcfg",
+      "description": "Counter-Strike 2, native x86-64 Steam Linux build 26445667, run by Android FEX 2610 directly. Direct FEX bridge with TSO emulation, the Turnip driver the app chooses for the GPU (Turnip Gen8 V37 patched on Adreno 840), native Vulkan output, native screen size with the window zoomed to the game (fullscreenStretched=2), all 8 cores. The game's pinning of main/render threads to the prime cores (perfPrimeCores) comes from the game profile. About 124 fps in de_dust2 without bots at 640x480 lowest graphics on a RedMagic Astra 2; a busy online match is slower. Starts only on about every second try (exit 139).",
+      "channel": "stable",
+      "tags": [
+        "Linux",
+        "FEX",
+        "64-bit",
+        "Turnip",
+        "Experimental"
+      ],
+      "testedOn": [
+        "RedMagic Astra 2 Gaming Tablet (SM8850P), Android 16"
+      ]
+    },
+    {
+      "id": "proton9-x64-box64-mali-system",
+      "name": "Dimensity / Mali (experimental)",
+      "file": "containers/proton9-x64-box64-mali-system.wcfg",
+      "description": "Untested starting point for MediaTek Dimensity phones: Proton 9.0 x86_64, Box64 0.4.4, DXVK 1.10.3, the wrapper on the phone's own (System) Vulkan driver with BC texture emulation, Zink OpenGL, FIFO present. Reports welcome.",
+      "channel": "prerelease",
+      "socs": [
+        "dimensity-9500",
+        "dimensity-9400",
+        "dimensity-9300",
+        "dimensity-9200",
+        "dimensity-9000"
+      ],
+      "tags": [
+        "Mali",
+        "System driver",
+        "Box64",
+        "DXVK 1.10"
+      ],
+      "platform": "windows",
+      "windowsArchitecture": "x86_64"
+    },
+    {
+      "id": "beamng-040-linux-lifted-arm64",
+      "name": "BeamNG 0.40 · Lifted ARM64",
+      "platform": "linux",
+      "file": "containers/beamng-040-linux-lifted-arm64.wcfg",
+      "description": "Runs the restored lifted build on Android with the driver chosen for the GPU and native Vulkan output. Uses the BeamNG profile’s 15 Hz dashboard cap.",
+      "channel": "stable",
+      "socs": [
+        "snapdragon-8-elite-gen-5"
+      ],
+      "tags": [
+        "Linux",
+        "ARM64",
+        "Lifted"
+      ],
+      "testedOn": [
+        "RedMagic Astra 2 (NP06J)"
+      ]
+    },
+    {
+      "id": "beamng-039-linux-lifted-arm64",
+      "name": "BeamNG 0.39.4 · Lifted ARM64",
+      "platform": "linux",
+      "file": "containers/beamng-039-linux-lifted-arm64.wcfg",
+      "description": "Runs the BeamNG 0.39.4 lifted build on Android with the driver chosen for the GPU, native Vulkan output, and a 15 Hz dashboard telemetry cap.",
+      "channel": "stable",
+      "socs": [
+        "snapdragon-8-elite-gen-5"
+      ],
+      "tags": [
+        "Linux",
+        "ARM64",
+        "Lifted"
+      ],
+      "testedOn": [
+        "RedMagic Astra 2 (NP06J)"
+      ]
+    },
+    {
+      "id": "counter-strike-source-linux-fex-bionic",
+      "name": "Linux, FEX (experimental)",
+      "platform": "linux",
+      "file": "containers/counter-strike-source-linux-fex-bionic.wcfg",
+      "description": "Counter-Strike: Source, the 64-bit Linux build (Steam build 27426680), run by Android FEX 2610 directly. The game draws through its own DXVK on Vulkan, with the Turnip driver the app chooses for the GPU. TSO on (FEX_TSOENABLED=1), 1280x720. Checked on a RedMagic Astra 2 (Android 16, Adreno 840) on 2026-12-30: main menu and de_dust2, about 350-400 FPS without bots. Online matches, sound and long sessions are untested.",
+      "channel": "stable",
+      "tags": [
+        "Linux",
+        "FEX",
+        "64-bit",
+        "Turnip",
+        "Experimental"
+      ],
+      "testedOn": [
+        "RedMagic Astra 2 Gaming Tablet (SM8850P), Android 16"
+      ]
     }
   ],
-  "revision": 10
+  "revision": 35
 }

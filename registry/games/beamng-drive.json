@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 15,
+  "revision": 34,
   "id": "beamng-drive",
   "name": "BeamNG.drive",
   "steam": {
@@ -12,7 +12,13 @@
       "BeamNG.drive.exe",
       "Bin64/BeamNG.drive.x64.exe",
       "BinArm64/BeamNG.drive.arm64.exe"
-    ]
+    ],
+    "defaults": {
+      "noSteam": {
+        "default": true,
+        "arg": "-nosteam"
+      }
+    }
   },
   "linux": {
     "executables": [
@@ -25,24 +31,27 @@
         "arg": "-nosteam"
       },
       "extras": {
-        "linuxNoProot": "0"
+        "cpuList": "noPrime",
+        "perfPrimeCores": "0"
       }
     }
   },
   "defaults": {
     "args": [],
     "extras": {
-      "fileCache": "1"
+      "fileCache": "1",
+      "graphicsFilterMode": "3"
     }
   },
   "versions": [
     {
       "id": "0.40",
       "label": "0.40.x",
+      "preferredPlatform": "linux",
       "status": "works",
       "default": true,
-      "notes": "Native Linux 0.40.1 x86-64: startup, CEF UI and Smallgrid rendering verified with published Box64 0.4.4-r4 on Snapdragon 8 Elite Gen 5. Main plus seven CEF helpers shared one read-only libcef code-cache inode; r4 is required for ELF caching, and existing shortcuts must select it explicitly. The preset keeps its legacy r3 identifier for compatibility but selects r4. BOX64_DYNAREC_STRONGMEM=1 retains limited x86 memory ordering: three consecutive cached menu launches passed with this setting after an intermittent CEF renderer crash under PERFORMANCE/STRONGMEM=0; this is a tested mitigation, not proof of the crash's root cause or long-run stability. Existing shortcuts must also apply this environment setting explicitly. Earlier Automation Test Track loading was verified on r3. Long-run performance is not established; uncapped testing reached Android thermal limits. Windows ARM64: retain Proton 9 ARM64EC with DD-Turnip native Vulkan and the current device GPU identity. Disable windows.ui in the ARM64 preset DLL overrides to avoid UISettings text-scaling recursion and a startup stack overflow; the 0.40.1 first-run UI was verified with this workaround. Proton 9 previously loaded GridMapv2; standard Proton 11 and CachyOS 11 failed during Vulkan device creation on the test device. The ARM64 profile remains experimental.",
-      "testedOn": "Samsung Galaxy Z Fold8 Ultra (SM-F976B), Snapdragon 8 Elite Gen 5",
+      "notes": "FEX 2610, run directly, 960x544 (preset beamng-040-linux-fex-bionic-960x544): the only preset for this version. On a Redmagic Astra 2 with BeamNG 0.40.4, Lowest graphics, West Coast, no traffic: about 73 FPS average (1% low 45) over three runs. Long-run performance is not established; uncapped testing reached Android thermal limits.",
+      "testedOn": "Samsung Galaxy Z Fold8 Ultra (SM-F976B), Snapdragon 8 Elite Gen 5; Redmagic Astra 2 (SM8850P), Android 16 (FEX preset, 0.40.4)",
       "match": {
         "versionFile": {
           "path": "integrity.json",
@@ -53,32 +62,48 @@
         }
       },
       "containers": [
-        "beamng-linux-box64-adreno735-performance",
-        "beamng-linux-box64-adreno730-performance",
-        "beamng-linux-box64-adreno740-performance",
-        "beamng-040-linux-box64-r3",
-        "beamng-040-windows-arm64-proton9-dd-turnip-device"
+        "beamng-040-linux-fex-bionic-960x544"
       ],
-      "preferredContainer": "beamng-040-linux-box64-r3",
+      "preferredContainer": "beamng-040-linux-fex-bionic-960x544",
+      "userData": {
+        "arg": "-userpath",
+        "links": {
+          "current/settings": "userdata/settings",
+          "current/mods": "userdata/mods"
+        }
+      },
+      "args": [
+        "-nogfxbindless"
+      ],
       "linux": {
         "resolution": "native",
         "extras": {
           "linuxTouchMode": "touchpad",
           "simTouchScreen": "0",
           "lsfgMultiplier": "0"
+        },
+        "env": {
+          "MESA_SHADER_CACHE_DISABLE": "false",
+          "FEX_DISABLEL2CACHE": "1",
+          "FEX_DYNAMICL1CACHE": "1",
+          "FEX_DYNAMICL1CACHEINCREASECOUNTHEURISTIC": "250",
+          "FEX_DYNAMICL1CACHEDECREASECOUNTHEURISTIC": "50"
         }
-      },
-      "preferredBySoc": {
-        "snapdragon-8s-gen-3": "beamng-linux-box64-adreno735-performance",
-        "snapdragon-8-gen-1": "beamng-linux-box64-adreno730-performance",
-        "snapdragon-8-gen-2": "beamng-linux-box64-adreno740-performance"
       }
     },
     {
       "id": "0.39",
       "label": "0.39.x",
+      "preferredPlatform": "linux",
+      "steam": {
+        "label": "0.39.4",
+        "size": 53633513758,
+        "manifests": {
+          "284161": "5975039348266591145"
+        }
+      },
       "status": "untested",
-      "notes": "Optional Linux FEX + bionic preset: 0.39.4 menus, Gridmap and West Coast driving checked on SM-F976B / Adreno 840. Uses direct FEX 2610, Vulkan thunks, sysmem, 1280x720, scalar TSO off and full x87 precision. TSO off relaxes x86 memory ordering; performance varies and freezes remain. Long-session stability and other devices are unverified. Requires an app build containing the FEX+bionic BeamNG fixes and executable-only shared-storage staging; an older app cannot gain these fixes from a registry refresh. Box64 recommendations are unchanged.",
+      "notes": "FEX 2610 Performance (TSO off), run directly, Vulkan thunks, the Turnip driver chosen by the app for the GPU (Turnip Gen8 V37 patched on Adreno 840), 960x544 with the app upscaler off (preset beamng-039-linux-fex-bionic-960x544): the only preset for this version. West Coast driving measured on a Redmagic Astra 2 and a Z Fold8 Ultra (about 100-110 FPS average at BeamNG's Lowest graphics). TSO off relaxes x86 memory ordering; some launches die at startup; long sessions are unverified. Needs an app build with the FEX BeamNG fixes.",
       "match": {
         "versionFile": {
           "path": "integrity.json",
@@ -89,24 +114,35 @@
         }
       },
       "containers": [
-        "beamng-linux-box64-adreno735-performance",
-        "beamng-linux-box64-adreno730-performance",
-        "beamng-linux-box64-adreno740-performance",
-        "cachyos-arm64ec-box64-dd-turnip",
-        "beamng-linux-box64-performance",
-        "beamng-039-linux-fex-bionic"
+        "beamng-039-linux-fex-bionic-960x544"
       ],
-      "preferredContainer": "cachyos-arm64ec-box64-dd-turnip",
-      "preferredBySoc": {
-        "snapdragon-8s-gen-3": "beamng-linux-box64-adreno735-performance",
-        "snapdragon-8-gen-1": "beamng-linux-box64-adreno730-performance",
-        "snapdragon-8-gen-2": "beamng-linux-box64-adreno740-performance"
+      "preferredContainer": "beamng-039-linux-fex-bionic-960x544",
+      "userData": {
+        "arg": "-userpath",
+        "links": {
+          "current/settings": "userdata/settings",
+          "current/mods": "userdata/mods"
+        }
+      },
+      "linux": {
+        "env": {
+          "MESA_SHADER_CACHE_DISABLE": "false",
+          "FEX_DISABLEL2CACHE": "1",
+          "FEX_DYNAMICL1CACHE": "1",
+          "FEX_DYNAMICL1CACHEINCREASECOUNTHEURISTIC": "250",
+          "FEX_DYNAMICL1CACHEDECREASECOUNTHEURISTIC": "50"
+        }
       }
     },
     {
       "id": "0.34",
       "label": "0.34.x",
+      "preferredPlatform": "linux",
+      "steam": {
+        "branch": "0.34.2_win7_no_updates"
+      },
       "status": "works",
+      "notes": "Native Linux 0.34.2: run it with Box64 (the Linux Box64 presets listed). FEX does not start it yet: its CEF library crashes about a second after the Lua VM loads (exit 139), so no FEX preset is offered for 0.34 for now. Its settings and mods are kept in the game folder (userData links from the game's 0.34 folder), tested with Box64.",
       "match": {
         "versionFile": {
           "path": "integrity.json",
@@ -117,23 +153,29 @@
         }
       },
       "containers": [
-        "beamng-linux-box64-adreno735-performance",
-        "beamng-linux-box64-adreno730-performance",
-        "beamng-linux-box64-adreno740-performance",
         "proton11-x64-box64-turnip-stable",
         "cachyos-x64-box64-dd-turnip",
         "beamng-linux-box64-performance"
       ],
       "preferredContainer": "proton11-x64-box64-turnip-stable",
-      "preferredBySoc": {
-        "snapdragon-8s-gen-3": "beamng-linux-box64-adreno735-performance",
-        "snapdragon-8-gen-1": "beamng-linux-box64-adreno730-performance",
-        "snapdragon-8-gen-2": "beamng-linux-box64-adreno740-performance"
+      "userData": {
+        "arg": "-userpath",
+        "links": {
+          "0.34/settings": "userdata/settings",
+          "0.34/mods": "userdata/mods"
+        }
       }
     },
     {
       "id": "0.31",
-      "label": "0.31.x",
+      "label": "0.31-0.33",
+      "preferredPlatform": "linux",
+      "steam": {
+        "label": "0.31",
+        "manifests": {
+          "284161": "3636968239114020978"
+        }
+      },
       "status": "untested",
       "match": {
         "versionFile": {
@@ -141,26 +183,30 @@
           "tail": 256,
           "regex": "\"version\":\\s*\"([0-9.]+)\"",
           "from": "0.31",
-          "until": "0.32"
+          "until": "0.34"
         }
       },
       "containers": [
-        "beamng-linux-box64-adreno735-performance",
-        "beamng-linux-box64-adreno730-performance",
-        "beamng-linux-box64-adreno740-performance",
         "beamng-linux-box64-performance"
       ],
       "preferredContainer": "beamng-linux-box64-performance",
-      "preferredBySoc": {
-        "snapdragon-8s-gen-3": "beamng-linux-box64-adreno735-performance",
-        "snapdragon-8-gen-1": "beamng-linux-box64-adreno730-performance",
-        "snapdragon-8-gen-2": "beamng-linux-box64-adreno740-performance"
-      },
-      "notes": "Linux driver selection for Adreno 735 / POCO F6 uses Mesa Turnip 26.2.2 and Android renderer Auto. Driver source/binary support is verified; BeamNG 0.31 gameplay on this device is not yet validated."
+      "notes": "The Linux and Android drivers are chosen by the app for the device GPU. BeamNG 0.31 to 0.33 gameplay is not yet validated. Like 0.28 these versions get the three-queue setting; it does no harm to versions that do not need it (0.34.2 starts with it).",
+      "linux": {
+        "env": {
+          "SKY_VK_GRAPHICS_QUEUES": "3"
+        }
+      }
     },
     {
       "id": "0.28",
-      "label": "0.28.x",
+      "label": "0.28-0.30",
+      "preferredPlatform": "linux",
+      "steam": {
+        "label": "0.28",
+        "manifests": {
+          "284161": "4251482876253852406"
+        }
+      },
       "status": "works",
       "match": {
         "versionFile": {
@@ -168,31 +214,25 @@
           "tail": 256,
           "regex": "\"version\":\\s*\"([0-9.]+)\"",
           "from": "0.28",
-          "until": "0.29"
+          "until": "0.31"
         }
       },
       "containers": [
-        "beamng-linux-box64-adreno735-performance",
-        "beamng-linux-box64-adreno730-performance",
-        "beamng-linux-box64-adreno740-performance",
         "proton9-x64-box64-zink-turnip263",
         "beamng-linux-box64-performance"
       ],
       "preferredContainer": "proton9-x64-box64-zink-turnip263",
-      "preferredBySoc": {
-        "snapdragon-8s-gen-3": "beamng-linux-box64-adreno735-performance",
-        "snapdragon-8-gen-1": "beamng-linux-box64-adreno730-performance",
-        "snapdragon-8-gen-2": "beamng-linux-box64-adreno740-performance"
-      },
+      "notes": "The game's Vulkan start-up takes three queues (graphics, present, transfer) from the graphics queue family and crashes in vkQueueWaitIdle when one is missing. SKY_VK_GRAPHICS_QUEUES=3 makes the app's Vulkan layer report three queues (and turns on Turnip's tu_emulate_second_queue so they can be created), with any Turnip build. Covers 0.28 to 0.30 (only 0.28 is tested).",
       "linux": {
         "env": {
-          "tu_emulate_second_queue": "true"
+          "SKY_VK_GRAPHICS_QUEUES": "3"
         }
       }
     },
     {
       "id": "0.20",
       "label": "0.20.x",
+      "preferredPlatform": "windows",
       "status": "works",
       "match": {
         "versionFile": {
@@ -204,18 +244,10 @@
         }
       },
       "containers": [
-        "beamng-linux-box64-adreno735-performance",
-        "beamng-linux-box64-adreno730-performance",
-        "beamng-linux-box64-adreno740-performance",
         "proton9-x64-box64-turnip-gen8",
         "beamng-linux-box64-performance"
       ],
-      "preferredContainer": "proton9-x64-box64-turnip-gen8",
-      "preferredBySoc": {
-        "snapdragon-8s-gen-3": "beamng-linux-box64-adreno735-performance",
-        "snapdragon-8-gen-1": "beamng-linux-box64-adreno730-performance",
-        "snapdragon-8-gen-2": "beamng-linux-box64-adreno740-performance"
-      }
+      "preferredContainer": "proton9-x64-box64-turnip-gen8"
     }
   ]
 }

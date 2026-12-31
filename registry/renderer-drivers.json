@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 15,
+  "revision": 17,
   "drivers": [
     {
       "id": "Turnip Gen8 V30",
@@ -17,23 +17,6 @@
       "sha256": "0f57b8400bec62fdd9140e2d6fd3caa603ed56b6e532a0708c871647d85320ca",
       "testedGpus": [],
       "notes": "Android Turnip Gen8 V30 package from the AdrenoTools registry. Upstream lists experimental Adreno 810 and 830 support; binary includes Adreno 810 and DMA-BUF import support. Pending device validation on both models, including Steam on Adreno 810 / Android API 36. Native Vulkan startup must still validate driver loading and DMA-BUF capabilities."
-    },
-    {
-      "id": "DD-Turnip v0.1.1",
-      "platform": "android",
-      "gpus": [
-        "840"
-      ],
-      "minApi": 29,
-      "maxApi": 37,
-      "priority": 100,
-      "dmaBufImport": true,
-      "url": "https://github.com/Droid-Deck/Drivers-CI/releases/download/DD-Turnip-v0.1.1/DD-Turnip-v0.1.1.zip",
-      "sha256": "576e1c0bf84e7505586cd7c6658438b794bfd7a101c213007176eed8d2ceb8f1",
-      "testedGpus": [
-        "840"
-      ],
-      "notes": "Android half of the bundle. Adreno 840 tested on SM-F976B/Android 17. Native Vulkan startup must still validate driver loading and DMA-BUF capabilities. GPU variants require their own explicit mapping."
     },
     {
       "id": "Turnip v26.2.0-R8",
@@ -88,6 +71,23 @@
       "notes": "Upstream v37 release explicitly supports A825/A829; binary includes Adreno (TM) 825/829 and external-memory FD/DMA-BUF import exports. Source chip IDs are 0x44030000 and 0x44030a20. Standard unpatched Android package; native rendering and DMA-BUF import still require validation on both GPUs."
     },
     {
+      "id": "Turnip Gen8 V37 patched",
+      "platform": "android",
+      "gpus": [
+        "840"
+      ],
+      "minApi": 29,
+      "maxApi": 37,
+      "priority": 100,
+      "dmaBufImport": true,
+      "url": "https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/download/v37/Turnip_Gen8_V37_patch.zip",
+      "sha256": "c03b5791610edfc9a9b1f42faeef6b37b07b332a0d5e3a29baf6ddc0a82e0dac",
+      "testedGpus": [
+        "840"
+      ],
+      "notes": "The author's A8xx build of V37. The automatic choice for Adreno 840 since 2026-12-30: the DD-Turnip builds (Droid-Deck) that were it before are not published any more. Measured on a RedMagic Astra 2 (SM8850P): BeamNG 0.41 Windows ARM64 43 FPS against 30 with DD-Turnip v0.1.1 in the same scene; Counter-Strike 2 needs it (the Mesa v27 builds expose a mesh shader extension the game fails on)."
+    },
+    {
       "id": "Mesa Turnip v27.0.0-20261104-r3-A8xx",
       "platform": "android",
       "gpus": [
@@ -102,7 +102,7 @@
       "testedGpus": [
         "840"
       ],
-      "notes": "Experimental A8xx Turnip (Mesa 27.0.0-devel, Vulkan 1.4.367, whitebelyash turnip/gen8 stack, KGSL) by The412Banner, release v27.0.0-20261104-r3; the zip and its library are byte-identical to the build measured here. Lower priority than DD-Turnip v0.1.1 so automatic selection on Adreno 840 is unchanged; selected explicitly by the BeamNG FEX + bionic presets. BeamNG 0.39.4 West Coast, Normal graphics, 1280x720 in-game, parked scene, Redmagic Astra 2 (Adreno 840): 41.4 fps against 40.3 for DD-Turnip (three alternating launch pairs, ahead in each; a 2-3% edge, not a large one). The builder's own release notes say its CI builds are not tested on a device."
+      "notes": "Experimental A8xx Turnip (Mesa 27.0.0-devel, Vulkan 1.4.367, whitebelyash turnip/gen8 stack, KGSL) by The412Banner, release v27.0.0-20261104-r3; the zip and its library are byte-identical to the build measured here. Lower priority than Turnip Gen8 V37 patched, the automatic choice on Adreno 840; selected explicitly by the BeamNG FEX + bionic presets. BeamNG 0.39.4 West Coast, Normal graphics, 1280x720 in-game, parked scene, Redmagic Astra 2 (Adreno 840): 41.4 fps against 40.3 for DD-Turnip (three alternating launch pairs, ahead in each; a 2-3% edge, not a large one). The builder's own release notes say its CI builds are not tested on a device."
     },
     {
       "id": "Mesa Turnip v27.0.0-20261112-r4-A8xx",
@@ -119,52 +119,7 @@
       "testedGpus": [
         "840"
       ],
-      "notes": "Experimental A8xx Turnip (Mesa 27.0.0-devel main of 2026-11-12, Vulkan 1.4.368, whitebelyash turnip/gen8 stack, KGSL) by The412Banner, release v27.0.0-20261112-r4. Metro Exodus on Box64 + bionic reaches its main menu only with this build: DD-Turnip v0.1.1, Turnip Gen8 V37 patched and the 2026-11-04 r3 build die in vkUpdateDescriptorSets (a 64-byte descriptor store past the end of a pool's mapping) within seconds to minutes (RedMagic Astra 2, 2026-12-21). Lower priority than DD-Turnip v0.1.1 so automatic selection on Adreno 840 is unchanged; selected explicitly by the Metro Exodus Box64 preset. The builder's own release notes say its CI builds are not tested on a device."
-    },
-    {
-      "id": "DD-Turnip v0.3.4",
-      "platform": "android",
-      "gpus": [
-        "840"
-      ],
-      "minApi": 29,
-      "maxApi": 37,
-      "priority": 80,
-      "dmaBufImport": true,
-      "url": "https://github.com/Droid-Deck/Drivers-CI/releases/download/DD-Turnip-v0.3.4/DD-Turnip-v0.3.4.zip",
-      "sha256": "81db74cff1bf6568581cfd79203bec22f48856006aeac09e9e0a3eb3f9416fc1",
-      "testedGpus": [],
-      "notes": "Android half of the Droid-Deck bundle (Mesa 27.0.0-devel (e2ab6687d5)), same zip layout as DD-Turnip v0.1.1. Not yet measured in SkyNetEmu. Lower priority than DD-Turnip v0.1.1 so automatic selection on Adreno 840 is unchanged; select it explicitly in a shortcut or container. Native Vulkan startup must still validate driver loading and DMA-BUF capabilities."
-    },
-    {
-      "id": "DD-Turnip v0.5.0",
-      "platform": "android",
-      "gpus": [
-        "840"
-      ],
-      "minApi": 29,
-      "maxApi": 37,
-      "priority": 85,
-      "dmaBufImport": true,
-      "url": "https://github.com/Droid-Deck/Drivers-CI/releases/download/DD-Turnip-v0.5.0/DD-Turnip-v0.5.0.zip",
-      "sha256": "031969ab730b6fef2ebc180c3687e778bb06aa11d8d4f191e18d6a7df425581f",
-      "testedGpus": [],
-      "notes": "Android half of the Droid-Deck bundle (Mesa 27.0.0-devel (56541164ee)), same zip layout as DD-Turnip v0.1.1. Not yet measured in SkyNetEmu. Lower priority than DD-Turnip v0.1.1 so automatic selection on Adreno 840 is unchanged; select it explicitly in a shortcut or container. Native Vulkan startup must still validate driver loading and DMA-BUF capabilities."
-    },
-    {
-      "id": "DD-Turnip v0.8.0",
-      "platform": "android",
-      "gpus": [
-        "840"
-      ],
-      "minApi": 29,
-      "maxApi": 37,
-      "priority": 86,
-      "dmaBufImport": true,
-      "url": "https://github.com/Droid-Deck/Drivers/releases/download/DD-Turnip-v0.8.0/DD-Turnip-v0.8.0.zip",
-      "sha256": "61a9eae797a55dd124c4f1bb73af3d8299804abe89be8471fb97b7f9c5196f1f",
-      "testedGpus": [],
-      "notes": "Android half of the Droid-Deck bundle (Mesa 27.0.0-devel (baa3113193), release DD-Turnip-v0.8.0 of Droid-Deck/Drivers; the zip also holds a Linux glibc driver), same zip layout as DD-Turnip v0.1.1 and v0.5.0. Not yet measured in SkyNetEmu. Lower priority than DD-Turnip v0.1.1 so automatic selection on Adreno 840 is unchanged; select it explicitly in a shortcut or container. Native Vulkan startup must still validate driver loading and DMA-BUF capabilities."
+      "notes": "Experimental A8xx Turnip (Mesa 27.0.0-devel main of 2026-11-12, Vulkan 1.4.368, whitebelyash turnip/gen8 stack, KGSL) by The412Banner, release v27.0.0-20261112-r4. Metro Exodus on Box64 + bionic reaches its main menu only with this build: DD-Turnip v0.1.1, Turnip Gen8 V37 patched and the 2026-11-04 r3 build die in vkUpdateDescriptorSets (a 64-byte descriptor store past the end of a pool's mapping) within seconds to minutes (RedMagic Astra 2, 2026-12-21). Lower priority than Turnip Gen8 V37 patched, the automatic choice on Adreno 840; selected explicitly by the Metro Exodus Box64 preset. The builder's own release notes say its CI builds are not tested on a device."
     },
     {
       "id": "RADV Xclipse (Mesa 27.0.0-devel-1fb017b)",
@@ -247,6 +202,126 @@
       "sha256": "fb2ddaa2456988e458fc39ece5ede507729c22f138477f481e185d38596b8dc3",
       "testedGpus": [],
       "notes": "PanVK for Mali by JimVulkan, release v1.7.0 (r11), MIT. Exynos processors only: the same GPUs are in MediaTek, Unisoc and Kirin chips, where upstream has open reports of phone reboots and failed device creation, so those keep the phone's driver until a processor is added to socs. Upstream tested Exynos 2100, 990, 9820, 1380 and 9611; 1280 has an open report of wrong textures in one game (mali-panvk#52); the others share a tested GPU. Arm's driver is Vulkan 1.1 on an Exynos 1280 in that report, below what DXVK 2 needs. The game's driver only (rendererAuto false). It decodes BCn itself (nativeBcn). Not tested by us on any device."
+    },
+    {
+      "id": "PanVK DanishSalute v0.7.1 (Mali-G1)",
+      "platform": "android",
+      "gpus": [
+        "mali-g1"
+      ],
+      "socs": [
+        "dimensity-9500"
+      ],
+      "minApi": 29,
+      "maxApi": 37,
+      "priority": 100,
+      "dmaBufImport": false,
+      "rendererAuto": false,
+      "auto": false,
+      "nativeBcn": true,
+      "env": {
+        "PANVK_VERTEX_AHEAD": "0"
+      },
+      "url": "https://github.com/DanishSalute/panvk-danishsalute-g1-ultra/releases/download/v0.7.1/panvk_danishsalute_v0.7.1_mali-g1.adpkg.zip",
+      "sha256": "7d23eec9b8ae1171d4509485093953e8cb23e2b6052c4da2d36884defc772be5",
+      "testedGpus": [],
+      "notes": "PanVK made for the Mali-G1-Ultra and PC games, tested by its author on an Oppo Find X9 (Fallout 4, Skyrim SE in short runs). Its author warns that single frames can flash in bright colours; PANVK_VERTEX_AHEAD=0 turns the cause off, so the app sets it (some speed is lost). Listed for people to choose; Auto stays on the phone's own driver. Not tested by us on any Dimensity."
+    },
+    {
+      "id": "Mesa-PanVK-27.0.0-devel-521d5e60aa",
+      "platform": "android",
+      "gpus": [
+        "mali-g720",
+        "mali-g925",
+        "mali-g1"
+      ],
+      "socs": [
+        "dimensity-8400",
+        "dimensity-9300",
+        "dimensity-9400",
+        "dimensity-9500"
+      ],
+      "minApi": 29,
+      "maxApi": 37,
+      "priority": 95,
+      "dmaBufImport": false,
+      "rendererAuto": false,
+      "auto": false,
+      "nativeBcn": true,
+      "url": "https://github.com/zenithblue-oss/panvk-kbase-android/releases/download/panvk-kbase-v27.0.0/Mesa-PanVK-Android-v27.0.0-521d5e60aa-adrenotools.zip",
+      "sha256": "6b0dc9679098bdd77add049b1e3a4344b19072fe058fd973705bbc8ed4d73c67",
+      "testedGpus": [],
+      "notes": "PanVK by zenithblue-oss, v27.0.0. Its author ran Direct3D 9 to 12 test scenes through DXVK and vkd3d-proton on a Mali-G720 (Dimensity 9300+), G925 (9400+) and G1-Ultra (9500); not on an 8400 or 8500. Long play is not tested upstream. Listed for people to choose; Auto stays on the phone's own driver. Not tested by us on any Dimensity."
+    },
+    {
+      "id": "VegaVK v1.4.5 (Universal CSF)",
+      "platform": "android",
+      "gpus": [
+        "mali-g720",
+        "mali-g1"
+      ],
+      "socs": [
+        "dimensity-8400",
+        "dimensity-9500"
+      ],
+      "minApi": 31,
+      "maxApi": 37,
+      "priority": 90,
+      "dmaBufImport": false,
+      "rendererAuto": false,
+      "auto": false,
+      "nativeBcn": true,
+      "url": "https://github.com/DavidVega707/VegaVK/releases/download/v1.4.5/VegaVK-v1.4.5-Universal-CSF.zip",
+      "sha256": "e9e307b0d906355a6b7a4bf1139795c85629d3ee3f4865accea59fc31606be24",
+      "testedGpus": [],
+      "notes": "VegaVK, PanVK developed on a POCO X7 Pro (Dimensity 8400, Mali-G720 MC7), MIT. One user runs an earlier version on a G1-Ultra. Listed for people to choose; Auto stays on the phone's own driver. Not tested by us on any Dimensity."
+    },
+    {
+      "id": "PanVK faux123 universal v2.0.0",
+      "platform": "android",
+      "gpus": [
+        "mali-g720"
+      ],
+      "socs": [
+        "dimensity-8400"
+      ],
+      "minApi": 29,
+      "maxApi": 37,
+      "priority": 85,
+      "dmaBufImport": false,
+      "rendererAuto": false,
+      "auto": false,
+      "nativeBcn": true,
+      "url": "https://github.com/faux123/panvk-faux123-driver-ace/releases/download/v2.0.0/panvk_faux123_universal_v2.0.0.adpkg.zip",
+      "sha256": "8f22191c20683d75e83bcd975a9263e1d24467a8ae8cc29df7d6b946ef425f1b",
+      "testedGpus": [],
+      "notes": "PanVK by faux123, v2.0.0. Its author names other GPUs, but it is the build most players use on these processors: 58 reports from Dimensity 8400 and 8500 phones in 3decker/3decker-NX-reports, rated 3.4 of 5, about as good as the phone's own driver there (Switch games, not Windows ones). Listed for people to choose; Auto stays on the phone's own driver. Not tested by us on any Dimensity."
+    },
+    {
+      "id": "PanVK Mali Bifrost and Valhall (kbase) (Mesa 27.0.0-devel-f434375)",
+      "platform": "android",
+      "gpus": [
+        "mali-g720",
+        "mali-g925",
+        "mali-g1"
+      ],
+      "socs": [
+        "dimensity-8400",
+        "dimensity-9300",
+        "dimensity-9400",
+        "dimensity-9500"
+      ],
+      "minApi": 31,
+      "maxApi": 37,
+      "priority": 80,
+      "dmaBufImport": false,
+      "rendererAuto": false,
+      "auto": false,
+      "nativeBcn": true,
+      "url": "https://github.com/JimVulkan/mali-panvk/releases/download/v1.7.0/mali-panvk-27.0.0-devel-r11.zip",
+      "sha256": "fb2ddaa2456988e458fc39ece5ede507729c22f138477f481e185d38596b8dc3",
+      "testedGpus": [],
+      "notes": "PanVK by JimVulkan, r11, MIT. Upstream tested the G720 (Dimensity 9300+), G925 (9400+) and G1-Ultra; open reports of wrong pictures and crashes on the G1-Ultra (mali-panvk#43, #51), and few good ones from 8400 and 8500. Listed for people to choose; Auto stays on the phone's own driver. Not tested by us on any Dimensity."
     }
   ]
 }

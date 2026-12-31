@@ -3,6 +3,16 @@
   "note": "Catalog of Linux-container packages for Winlator skyNET: x86 emulators and Vulkan (Turnip) drivers built for the Linux runtime (glibc aarch64). The Wine components stay in contents.json.",
   "emulators": [
     {
+      "id": "box64-0.4.4-r4",
+      "name": "Box64",
+      "emulator": "box64",
+      "version": "0.4.4-r4",
+      "channel": "prerelease",
+      "url": "https://github.com/skynetigor/winlator-skynet-components/releases/download/linux-box64-0.4.4-r4/box64-0.4.4-r4-linux-aarch64.tar.zst",
+      "sha256": "1214364a7c640c2213d778fb560e359ba55f9ca228d2a7205040d34ea07c000f",
+      "size": 16243258
+    },
+    {
       "id": "box64-0.4.4-r3",
       "name": "Box64",
       "emulator": "box64",
@@ -23,14 +33,14 @@
       "size": 16228960
     },
     {
-      "id": "box64-0.4.4-r4",
-      "name": "Box64",
-      "emulator": "box64",
-      "version": "0.4.4-r4",
+      "id": "fex-2610",
+      "name": "FEX",
+      "emulator": "fex",
+      "version": "2610",
       "channel": "prerelease",
-      "url": "https://github.com/skynetigor/winlator-skynet-components/releases/download/linux-box64-0.4.4-r4/box64-0.4.4-r4-linux-aarch64.tar.zst",
-      "sha256": "1214364a7c640c2213d778fb560e359ba55f9ca228d2a7205040d34ea07c000f",
-      "size": 16243258
+      "url": "https://github.com/skynetigor/winlator-skynet-components/releases/download/linux-fex-2610/fex-2610-linux-aarch64.tar.zst",
+      "sha256": "a5633ead7d57f327176de618d3cdf622e9a68302bd934051760a4f61114c38c4",
+      "size": 2144270
     },
     {
       "id": "box64-0.4.5-r1",
@@ -41,16 +51,6 @@
       "url": "https://github.com/skynetigor/winlator-skynet-components/releases/download/linux-box64-0.4.5-r1/box64-0.4.5-r1-linux-aarch64.tar.zst",
       "sha256": "41af1bfa607c1b1122c38327e933ab5f7789354e47b0881c15ea9103710e1a47",
       "size": 19072365
-    },
-    {
-      "id": "fex-2610",
-      "name": "FEX",
-      "emulator": "fex",
-      "version": "2610",
-      "channel": "prerelease",
-      "url": "https://github.com/skynetigor/winlator-skynet-components/releases/download/linux-fex-2610/fex-2610-linux-aarch64.tar.zst",
-      "sha256": "a5633ead7d57f327176de618d3cdf622e9a68302bd934051760a4f61114c38c4",
-      "size": 2144270
     },
     {
       "id": "fex-2611",
@@ -95,10 +95,26 @@
       "size": 3229260,
       "gpus": [
         "735",
-        "740"
+        "740",
+        "750"
       ],
       "testedGpus": [],
-      "notes": "Mesa 26.2.2 packaged library includes FD735 and FD740; exact 735/740 defaults, hardware validation pending. Linux/glibc KGSL driver; Android renderer is a separate package."
+      "notes": "Mesa 26.2.2 packaged library includes FD735, FD740 and FD750; exact 735/740/750 defaults, hardware validation pending. Linux/glibc KGSL driver; Android renderer is a separate package."
+    },
+    {
+      "id": "turnip-v27.0.0-20261024-r6-linux",
+      "name": "Mesa Turnip v27.0.0-20261024-r6 Linux (A6xx/A7xx)",
+      "version": "27.0.0-20261024-r6",
+      "channel": "prerelease",
+      "source": "The412Banner/Banners-Turnip",
+      "url": "https://github.com/The412Banner/Banners-Turnip/releases/download/v27.0.0-20261024-r6/Turnip-v27.0.0-20261024-r6-Linux.zip",
+      "sha256": "596d9f131943addfd383267f9da13ebc7d420f2a2371bd0764b1fe1f3ae9f55b",
+      "size": 3222924,
+      "gpus": [
+        "730"
+      ],
+      "testedGpus": [],
+      "notes": "Linux/glibc KGSL build; upstream metadata targets A6xx/A7xx and the library contains FD730. Candidate for Snapdragon 8 Gen 1 / Adreno 730; device rendering is untested."
     },
     {
       "id": "turnip-v26.3.0-20261011-710-720-test-linux",
@@ -133,21 +149,6 @@
         "840"
       ],
       "notes": "Linux/glibc KGSL A8xx build (Adreno 810-840) from Mesa main ab1502f with the gen8 and WinNative A8xx patches. Adreno 840: BeamNG 0.40 runs (GPU faults recover, no lock screen) but slower than 26.3.0."
-    },
-    {
-      "id": "turnip-v27.0.0-20261024-r6-linux",
-      "name": "Mesa Turnip v27.0.0-20261024-r6 Linux (A6xx/A7xx)",
-      "version": "27.0.0-20261024-r6",
-      "channel": "prerelease",
-      "source": "The412Banner/Banners-Turnip",
-      "url": "https://github.com/The412Banner/Banners-Turnip/releases/download/v27.0.0-20261024-r6/Turnip-v27.0.0-20261024-r6-Linux.zip",
-      "sha256": "596d9f131943addfd383267f9da13ebc7d420f2a2371bd0764b1fe1f3ae9f55b",
-      "size": 3222924,
-      "gpus": [
-        "730"
-      ],
-      "testedGpus": [],
-      "notes": "Linux/glibc KGSL build; upstream metadata targets A6xx/A7xx and the library contains FD730. Candidate for Snapdragon 8 Gen 1 / Adreno 730; device rendering is untested."
     }
   ],
   "desktops": [
@@ -174,10 +175,16 @@
     }
   ],
   "steam": {
-    "emulator": "box64-0.4.4-r3",
+    "runtime": "bannerlator-r9",
+    "emulator": "box64-0.4.4-r4",
+    "emulatorPreset": "PERFORMANCE",
+    "driver": "turnip-v26.3.0-20261011-a8xx-linux",
+    "glDriver": "zink",
+    "vulkanPresent": "native",
     "driverByGpu": {
       "735": "turnip-mesa-26.2.2-linux-aarch64",
       "740": "turnip-mesa-26.2.2-linux-aarch64",
+      "750": "turnip-mesa-26.2.2-linux-aarch64",
       "730": "turnip-v27.0.0-20261024-r6-linux"
     }
   }

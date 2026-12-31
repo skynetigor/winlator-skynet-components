@@ -103,6 +103,14 @@
       "gpus": []
     },
     {
+      "family": "dimensity-8400",
+      "name": "Dimensity 8400 / 8500",
+      "models": [
+        "MT6899"
+      ],
+      "gpus": []
+    },
+    {
       "family": "exynos-2600",
       "name": "Exynos 2600",
       "models": [
