@@ -607,6 +607,81 @@
     "family": "xclipse"
   },
   {
+    "id": "renderer-driver-danishsalute-panvk-g1-v0.7.1",
+    "name": "PanVK DanishSalute v0.7.1 (Mali-G1)",
+    "type": "RendererDriver",
+    "source": "DanishSalute/panvk-danishsalute-g1-ultra",
+    "verName": "PanVK-DanishSalute-v0.7.1",
+    "verCode": 1,
+    "remoteUrl": "https://github.com/DanishSalute/panvk-danishsalute-g1-ultra/releases/download/v0.7.1/panvk_danishsalute_v0.7.1_mali-g1.adpkg.zip",
+    "channel": "prerelease",
+    "gpus": [
+      "g1"
+    ],
+    "family": "mali"
+  },
+  {
+    "id": "renderer-driver-zenithblue-panvk-v27.0.0",
+    "name": "Mesa-PanVK-27.0.0-devel-521d5e60aa",
+    "type": "RendererDriver",
+    "source": "zenithblue-oss/panvk-kbase-android",
+    "verName": "Mesa-PanVK-v27.0.0",
+    "verCode": 1,
+    "remoteUrl": "https://github.com/zenithblue-oss/panvk-kbase-android/releases/download/panvk-kbase-v27.0.0/Mesa-PanVK-Android-v27.0.0-521d5e60aa-adrenotools.zip",
+    "channel": "prerelease",
+    "gpus": [
+      "g720",
+      "g925",
+      "g1"
+    ],
+    "family": "mali"
+  },
+  {
+    "id": "renderer-driver-davidvega707-vegavk-v1.4.5",
+    "name": "VegaVK v1.4.5 (Universal CSF)",
+    "type": "RendererDriver",
+    "source": "DavidVega707/VegaVK",
+    "verName": "VegaVK-v1.4.5",
+    "verCode": 1,
+    "remoteUrl": "https://github.com/DavidVega707/VegaVK/releases/download/v1.4.5/VegaVK-v1.4.5-Universal-CSF.zip",
+    "channel": "prerelease",
+    "gpus": [
+      "g720",
+      "g1"
+    ],
+    "family": "mali"
+  },
+  {
+    "id": "renderer-driver-faux123-panvk-universal-v2.0.0",
+    "name": "PanVK faux123 universal v2.0.0",
+    "type": "RendererDriver",
+    "source": "faux123/panvk-faux123-driver-ace",
+    "verName": "PanVK-faux123-v2.0.0",
+    "verCode": 1,
+    "remoteUrl": "https://github.com/faux123/panvk-faux123-driver-ace/releases/download/v2.0.0/panvk_faux123_universal_v2.0.0.adpkg.zip",
+    "channel": "prerelease",
+    "gpus": [
+      "g720"
+    ],
+    "family": "mali"
+  },
+  {
+    "id": "renderer-driver-jimvulkan-panvk-r11",
+    "name": "PanVK Mali Bifrost and Valhall (kbase) (Mesa 27.0.0-devel-f434375)",
+    "type": "RendererDriver",
+    "source": "JimVulkan/mali-panvk",
+    "verName": "PanVK-Mali-r11",
+    "verCode": 1,
+    "remoteUrl": "https://github.com/JimVulkan/mali-panvk/releases/download/v1.7.0/mali-panvk-27.0.0-devel-r11.zip",
+    "channel": "prerelease",
+    "gpus": [
+      "g720",
+      "g925",
+      "g1"
+    ],
+    "family": "mali"
+  },
+  {
     "id": "renderer-driver-stevenmxz-v891.7-v891.7",
     "name": "v891.7 (StevenMXZ v891.7)",
     "type": "RendererDriver",
