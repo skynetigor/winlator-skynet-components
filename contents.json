@@ -732,6 +732,20 @@
     "family": "adreno"
   },
   {
+    "id": "renderer-driver-skynet-turnip-a840-detroit9",
+    "name": "Turnip for Detroit: Become Human (Adreno 840)",
+    "type": "RendererDriver",
+    "source": "skynetigor/winlator-skynet-components",
+    "verName": "Turnip-A840-Detroit9",
+    "verCode": 1,
+    "remoteUrl": "https://github.com/skynetigor/winlator-skynet-components/releases/download/turnip-a840-detroit9/Turnip-A840-Detroit9.zip",
+    "channel": "prerelease",
+    "gpus": [
+      "840"
+    ],
+    "family": "adreno"
+  },
+  {
     "id": "renderer-driver-stevenmxz-v37-turnip-v26.3.0-r6-oneui",
     "name": "Turnip_v26.3.0-R6-Oneui (StevenMXZ v37)",
     "type": "RendererDriver",
